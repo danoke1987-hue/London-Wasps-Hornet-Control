@@ -65,5 +65,5 @@ export interface FAQItem {
   id: string;
   question: string;
   answer: string;
-  category: 'safety' | 'pricing' | 'process' | 'commercial';
+  category: 'safety' | 'pricing' | 'process' | 'commercial' | 'identification' | 'prevention' | 'lifecycle';
 }
