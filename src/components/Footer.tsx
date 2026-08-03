@@ -85,7 +85,7 @@ export default function Footer({ onNavigate }: FooterProps) {
 
           {/* Service options */}
           <div className="space-y-4">
-            <h4 className="text-xs font-black uppercase tracking-widest text-slate-400">Our Services</h4>
+            <h4 className="text-xs font-black uppercase tracking-widest text-slate-400">Services & Emergency</h4>
             <ul className="space-y-2 text-xs font-bold text-slate-400">
               <li>
                 <Link to="/service/wasp-nest-removal" className="hover:text-amber-500 transition-colors">
@@ -98,18 +98,23 @@ export default function Footer({ onNavigate }: FooterProps) {
                 </Link>
               </li>
               <li>
-                <Link to="/pest/honeybee" className="hover:text-amber-500 transition-colors">
-                  Live Honeybee Extraction
+                <Link to="/service/emergency-removal" className="hover:text-red-400 text-red-400 font-extrabold transition-colors">
+                  24/7 Out-of-Hours Emergency Removal
                 </Link>
               </li>
               <li>
-                <Link to="/pest/bumblebee" className="hover:text-amber-500 transition-colors">
-                  Bumblebee Relocation Survey
+                <Link to="/service/residential-control" className="hover:text-amber-500 transition-colors">
+                  Residential Home Control
                 </Link>
               </li>
               <li>
                 <Link to="/service/commercial-control" className="hover:text-amber-500 transition-colors">
-                  Commercial Compliance Surveys
+                  Commercial Business SLA
+                </Link>
+              </li>
+              <li>
+                <Link to="/pest/honeybee" className="hover:text-amber-500 transition-colors">
+                  Live Honeybee Relocation
                 </Link>
               </li>
             </ul>
@@ -129,31 +134,38 @@ export default function Footer({ onNavigate }: FooterProps) {
             </ul>
           </div>
 
-          {/* Core Information & Accreditations */}
+          {/* Guides, Blog & Knowledge */}
           <div className="space-y-4">
-            <h4 className="text-xs font-black uppercase tracking-widest text-slate-400">Information</h4>
+            <h4 className="text-xs font-black uppercase tracking-widest text-slate-400">Guides & Knowledge</h4>
             <ul className="space-y-2 text-xs font-bold text-slate-400">
               <li>
-                <button onClick={() => handleItemClick('coverage')} className="hover:text-amber-500 transition-colors cursor-pointer">
-                  Postcode Coverage Check
+                <button onClick={() => handleItemClick('faqs')} className="hover:text-amber-500 transition-colors cursor-pointer text-left">
+                  Wasp Nest Prevention & Loft Sealing
                 </button>
               </li>
               <li>
-                <button onClick={() => handleItemClick('estimator')} className="hover:text-amber-500 transition-colors cursor-pointer">
-                  Pricing Estimator
+                <button onClick={() => handleItemClick('faqs')} className="hover:text-amber-500 transition-colors cursor-pointer text-left">
+                  Queen Wasp Identification Guide
                 </button>
               </li>
               <li>
-                <button onClick={() => handleItemClick('faqs')} className="hover:text-amber-500 transition-colors cursor-pointer">
-                  Safety & FAQ Portal
+                <button onClick={() => handleItemClick('faqs')} className="hover:text-amber-500 transition-colors cursor-pointer text-left">
+                  Wasp Sting Emergency First-Aid
+                </button>
+              </li>
+              <li>
+                <button onClick={() => handleItemClick('estimator')} className="hover:text-amber-500 transition-colors cursor-pointer text-left">
+                  Instant Removal Price Estimator
+                </button>
+              </li>
+              <li>
+                <button onClick={() => handleItemClick('coverage')} className="hover:text-amber-500 transition-colors cursor-pointer text-left">
+                  Live 670+ Postcode Checker
                 </button>
               </li>
               <li>
                 <p className="text-[11px] leading-relaxed font-semibold text-slate-500 mt-2">
-                  Conforms strictly to BPCA Codes of Practice, COSHH, and supported by a £5 Million public liability shield.
-                </p>
-                <p className="text-[10px] text-slate-600 mt-1 leading-relaxed">
-                  Company #08412903 • HQ: Battersea Park Road, London SW11.
+                  BPCA Codes of Practice, COSHH compliant & £5M public liability insured.
                 </p>
               </li>
             </ul>

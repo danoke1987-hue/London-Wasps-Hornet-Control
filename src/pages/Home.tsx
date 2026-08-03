@@ -13,6 +13,8 @@ import CostCalculator from '../components/Calculator';
 import BookingForm from '../components/BookingForm';
 import Reviews from '../components/Reviews';
 import FAQs from '../components/FAQs';
+import TopicalClusters from '../components/TopicalClusters';
+import InternalLinkingHub from '../components/InternalLinkingHub';
 import { CostEstimate } from '../types';
 import { Home as HomeIcon, Building2, Timer, CheckCircle2, Phone } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
@@ -246,6 +248,9 @@ export default function Home({
       {/* Interactive Insect Diagnostic Portal */}
       <PestIdentifier onSelectPest={setSelectedPest} onNavigate={handleNavigateLocal} />
 
+      {/* Wasp Nest Removal Topical Location Clusters */}
+      <TopicalClusters />
+
       {/* Interactive Live Postcode Coverage Monitor */}
       <CoverageChecker initialPostcode={prefilledPostcode} onNavigate={handleNavigateLocal} />
 
@@ -263,6 +268,9 @@ export default function Home({
 
       {/* Dynamic Frequently Asked Questions Accordions */}
       <FAQs />
+
+      {/* Internal Linking Authority Hub */}
+      <InternalLinkingHub />
     </>
   );
 }

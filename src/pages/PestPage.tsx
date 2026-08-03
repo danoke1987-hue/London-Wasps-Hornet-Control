@@ -7,6 +7,7 @@ import React, { useState, useEffect } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { pestsData } from '../data/pests';
 import BookingForm from '../components/BookingForm';
+import InternalLinkingHub from '../components/InternalLinkingHub';
 import { 
   ShieldCheck, Phone, ArrowLeft, CheckCircle2, 
   ChevronRight, Bug, AlertOctagon, Heart, HelpCircle, ShieldAlert 
@@ -318,6 +319,9 @@ export default function PestPage() {
           </div>
         </div>
       </section>
+
+      {/* Internal Linking Authority Hub */}
+      <InternalLinkingHub currentId={pestId} />
     </div>
   );
 }

@@ -8,6 +8,7 @@ import { useParams, Link, useNavigate } from 'react-router-dom';
 import { coverageData } from '../data/postcodes';
 import CostCalculator from '../components/Calculator';
 import BookingForm from '../components/BookingForm';
+import InternalLinkingHub from '../components/InternalLinkingHub';
 import { CostEstimate } from '../types';
 import { 
   ShieldCheck, MapPin, Truck, Timer, Users, Phone, 
@@ -321,6 +322,9 @@ export default function ZonePage() {
           </div>
         </div>
       </section>
+
+      {/* Internal Linking Hub */}
+      <InternalLinkingHub currentCategory="location" currentId={zoneId} />
     </div>
   );
 }

@@ -8,6 +8,8 @@ import { useParams, Link, useNavigate } from 'react-router-dom';
 import { countiesData } from '../data/counties';
 import { neighborhoodsData } from '../data/neighborhoods';
 import BookingForm from '../components/BookingForm';
+import InternalLinkingHub from '../components/InternalLinkingHub';
+import TopicalClusters from '../components/TopicalClusters';
 import CostCalculator from '../components/Calculator';
 import { CostEstimate } from '../types';
 import { 
@@ -376,6 +378,12 @@ export default function PostcodeAreaPage() {
           </div>
         </div>
       </section>
+
+      {/* Topical Location Clusters */}
+      <TopicalClusters />
+
+      {/* Internal Linking Hub */}
+      <InternalLinkingHub currentCategory="location" currentId={normPostcode} />
     </div>
   );
 }

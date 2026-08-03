@@ -7,6 +7,8 @@ import React, { useState, useEffect } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import CostCalculator from '../components/Calculator';
 import BookingForm from '../components/BookingForm';
+import InternalLinkingHub from '../components/InternalLinkingHub';
+import TopicalClusters from '../components/TopicalClusters';
 import { CostEstimate } from '../types';
 import { 
   ShieldCheck, Phone, ArrowLeft, CheckCircle2, 
@@ -451,6 +453,12 @@ export default function ServicePage() {
           </div>
         </div>
       </section>
+
+      {/* Wasp Nest Removal Topical Location Clusters */}
+      <TopicalClusters />
+
+      {/* Internal Linking Hub */}
+      <InternalLinkingHub currentCategory="service" currentId={serviceId} />
     </div>
   );
 }
