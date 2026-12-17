@@ -19,43 +19,43 @@ export const faqs: FAQItem[] = [
     id: 'process-2',
     category: 'process',
     question: 'How long does a wasp nest treatment take?',
-    answer: 'The physical application of the treatment usually takes between 20 to 45 minutes depending on the accessibility and height of the nest. Within 2 to 3 hours, up to 90% of wasp activity will cease, and complete colony eradication is achieved within 24 hours.'
+    answer: 'The physical application of the treatment usually takes between 20 to 45 minutes depending on the accessibility and height of the nest. Foragers continue entering and carrying dust into the comb for a few hours, and activity usually stops completely within 24 to 48 hours.'
   },
   {
     id: 'process-3',
     category: 'process',
     question: 'Is one visit enough to kill a wasp nest?',
-    answer: 'Yes, in over 98% of cases, a single professional visit is completely sufficient to exterminate the entire nest. In rare instances where a secondary entrance was missed or the nest is unusually large, we return to re-treat the nest free of charge under our 100% eradication guarantee.'
+    answer: 'Yes, in the vast majority of cases, a single visit stops the nest completely. Where a secondary entrance exists or activity continues after 48 hours, we return and re-treat that nest free of charge under our 48-hour follow-up guarantee.'
   },
   {
     id: 'process-4',
     category: 'process',
     question: 'Do you remove the physical nest structure?',
-    answer: 'In most cases, physical removal of the empty nest is not necessary because dead nests never attract new wasps and naturally biodegrade over time. Leaving the treated nest in place acts as a natural deterrent to queen wasps the following spring. However, if the nest is accessible and you specifically want it physically removed for cosmetic or renovation reasons, our technician can remove it once it is completely inactive.'
+    answer: 'In most cases, physical removal of the empty nest is not needed because wasps do not reuse old nests from previous years. Leaving the treated paper shell in place causes no harm unless it sits right inside an occupied living space or blocks renovations — if physical removal is requested once the nest is inactive, this is quoted separately.'
   },
   {
     id: 'process-5',
     category: 'process',
     question: 'What if the wasp nest is hidden inside a cavity wall?',
-    answer: 'We specialize in treating hidden wall cavity nests without knocking down plasterboard. Our technicians inject micro-encapsulated insecticidal dust directly into the primary entry/exit gap on the external brickwork or mortar using high-pressure telescopic lances. Returning wasps carry the powder deep into the internal cavity nest.'
+    answer: 'We treat hidden wall cavity nests without knocking down plasterboard. A trained technician injects HSE/BPR-authorised professional insecticidal dust directly into the active external entry gap using extension lances so returning workers carry the powder inside to the nest.'
   },
   {
     id: 'process-6',
     category: 'process',
     question: 'Can you treat wasp nests in roof spaces, soffits, and chimneys?',
-    answer: 'Yes. Roof soffits, eaves, fascia boards, and chimney flues are among the most common nesting spots in London homes. We use extendable carbon-fibre lances reaching up to 10 meters from the ground, allowing us to treat roof nests safely without scaffolding or ladders.'
+    answer: 'Yes. Roof soffits, eaves, fascia boards, and chimney flues are among the most common nesting spots in London homes. We use extendable carbon-fibre lances reaching up to 10 metres from ground level where safe sightlines exist, avoiding unnecessary scaffolding.'
   },
   {
     id: 'process-7',
     category: 'process',
     question: 'What chemicals or insecticides do you use?',
-    answer: 'We use professional-use-only, HSE-approved synthetic pyrethroid insecticides (such as Benthocarb, Permethrin, or Deltamethrin powder and aerosols). These formulations are engineered for high potency against insects while remaining low-toxicity to mammals once applied correctly.'
+    answer: 'We apply HSE/BPR-authorised professional-use insecticidal dust (typically a permethrin- or cypermethrin-based formulation) into the nest entrance, or an approved aerosol/foam where dust is unsuitable (such as an exposed aerial bush nest). When placed inside a concealed nest void, treated residues pose minimal risk to pets or residents once outside activity ceases.'
   },
   {
     id: 'process-8',
     category: 'process',
-    question: 'What happens immediately after the technician sprays the nest?',
-    answer: 'Immediately after application, you will notice a brief spike in wasp activity lasting 15 to 30 minutes. The wasps become hyperactive and disoriented as the treatment takes effect. Activity will rapidly decline after 1 hour, and the nest will be quiet by nightfall.'
+    question: 'What happens immediately after the technician treats the nest?',
+    answer: 'Immediately after application, returning wasps remain active for a few hours as they carry dust into the comb. Activity declines steadily through the day and normally ceases completely within 24–48 hours.'
   },
   {
     id: 'process-9',
@@ -121,7 +121,7 @@ export const faqs: FAQItem[] = [
     id: 'process-19',
     category: 'process',
     question: 'Can a nest be treated if it is completely invisible from the outside?',
-    answer: 'Yes. Even if the nest structure cannot be seen, wasps must enter and exit through a specific gap (e.g., between roof tiles, air bricks, or timber cladding). Treating this entry point guarantees eradication.'
+    answer: 'Yes. Even if the comb itself is hidden inside a cavity wall or loft soffit, wasps must travel through an active flight entrance. Dusting that entrance allows returning workers to carry treatment inside to the nest.'
   },
   {
     id: 'process-20',
@@ -230,92 +230,92 @@ export const faqs: FAQItem[] = [
   {
     id: 'pricing-1',
     category: 'pricing',
-    question: 'Is your wasp nest treatment 100% guaranteed?',
-    answer: 'Yes! Every treatment comes with an unconditional 100% Eradication Guarantee. If there is still active wasp movement at the treated nest 48 hours after our visit, we return and re-treat it free of charge.'
+    question: 'How does your 48-hour follow-up guarantee work?',
+    answer: 'If a treated nest remains active 48 hours after treatment, let us know and we will return and re-treat that nest free of charge.'
   },
   {
     id: 'pricing-2',
     category: 'pricing',
     question: 'What happens if the wasps aren’t gone within 48 hours?',
-    answer: 'Simply call our dispatch team or email us with your booking reference. We will schedule a priority technician to revisit your property and re-apply treatment at zero additional cost.'
+    answer: 'Call 020 8819 8627 or email info@waspnestexterminators.co.uk with your reference so we can schedule a free follow-up visit on that nest.'
   },
   {
     id: 'pricing-3',
     category: 'pricing',
-    question: 'Is there any re-visit fee if the nest isn’t dead?',
-    answer: 'No. Re-visits under our guarantee are completely free of charge. There are no call-out fees or hidden charges.'
+    question: 'Is there any re-visit fee if the nest remains active after 48 hours?',
+    answer: 'No. Follow-up re-treatments on the same treated nest after 48 hours are free of charge.'
   },
   {
     id: 'pricing-4',
     category: 'pricing',
     question: 'How much does wasp nest removal cost in London?',
-    answer: 'Our fixed residential prices start at £95 for a standard wasp nest treatment and £160 for hornets. This includes full technician call-out, diagnostic inspection, high-reach treatment, and our written guarantee.'
+    answer: 'Our residential prices start from £95 for a standard wasp nest, £160 for a hornet nest, and £110 for commercial premises. Any additional nests treated on the same visit are +£30, specialist high-reach roof access is +£40, and out-of-hours visits are +£45 ([[CONFIRM VAT INCLUSION]]).'
   },
   {
     id: 'pricing-5',
     category: 'pricing',
     question: 'Do you charge extra for high or hard-to-reach nests?',
-    answer: 'Our standard high-reach lance equipment (up to 10m) is included in our standard rate. Extremely complex access situations requiring specialized rope access or cherry pickers will be quoted transparently before work begins.'
+    answer: 'Ground- and first-floor work is included in our base price. Where specialist high-reach roof access is required, a +£40 surcharge applies and is confirmed clearly before dispatch.'
   },
   {
     id: 'pricing-6',
     category: 'pricing',
     question: 'Is there a discount for a second nest on the same property?',
-    answer: 'Yes! If our technician discovers a secondary or tertiary nest during the same visit, we treat each additional nest for just £30—a saving of over 60%.'
+    answer: 'Yes. Additional nests identified and treated during the same visit are charged at +£30 each.'
   },
   {
     id: 'pricing-7',
     category: 'pricing',
     question: 'How do I pay for the service?',
-    answer: 'We accept all major debit and credit cards (Visa, Mastercard, American Express), contactless payments via mobile card readers on-site, bank transfers, and cash.'
+    answer: 'Payment details and VAT status ([[CONFIRM VAT INCLUSION]]) are confirmed clearly when booking. Major cards, bank transfer, or cash are accepted on completion.'
   },
   {
     id: 'pricing-8',
     category: 'pricing',
-    question: 'Do you charge a call-out fee if no nest is found?',
-    answer: 'If our technician conducts a thorough inspection of your property and confirms there is no active nest (e.g., individual foraging wasps or bees), a small standard inspection fee applies to cover time and travel.'
+    question: 'What if no active wasp nest is found, or the insects are bees?',
+    answer: 'We inspect before treating. Honeybee swarms are not treated — we refer accessible swarms to local BBKA swarm collectors. Any minimum inspection charge is explained clearly over the phone before attendance.'
   },
   {
     id: 'pricing-9',
     category: 'pricing',
     question: 'Are hornet nest treatments more expensive than wasp nest treatments?',
-    answer: 'Hornet nest treatments start at £160 due to the larger insect size, higher venom potency, increased risk level, and greater volume of active ingredient required for complete eradication.'
+    answer: 'Yes. Hornet nest treatments start from £160 due to larger insect size, heavier protective equipment, and additional containment time.'
   },
   {
     id: 'pricing-10',
     category: 'pricing',
     question: 'Do London councils charge for wasp nest removal?',
-    answer: 'Most London borough councils no longer provide free pest control for wasps. Those that do offer the service often charge between £80-£120 with waiting times of up to 1-2 weeks. We offer same-day response at competitive rates.'
+    answer: 'Most London councils have stopped offering in-house wasp removal or contract it out with waiting lists of several days. Private treatment lets you book same-day attendance (usually within 2–4 hours) with transparent upfront pricing.'
   },
   {
     id: 'pricing-11',
     category: 'pricing',
     question: 'Is wasp nest removal covered by home insurance?',
-    answer: 'Standard home insurance policies typically exclude routine pest infestations unless you have an emergency home emergency add-on policy. Check with your provider, but booking directly with us is usually faster and more cost-effective.'
+    answer: 'Standard home insurance policies normally exclude routine pest infestations unless you hold a specific home-emergency add-on.'
   },
   {
     id: 'pricing-12',
     category: 'pricing',
-    question: 'Are emergency same-day appointments priced higher?',
-    answer: 'Standard same-day visits booked during regular hours carry no extra charge. Rapid 1-hour emergency dispatch or late-night/weekend call-outs carry a small urgency fee clearly shown in our calculator.'
+    question: 'Are evening or weekend emergency appointments priced higher?',
+    answer: 'Standard daytime visits carry no urgency fee. Out-of-hours evening, weekend, or bank holiday emergency visits carry a +£45 surcharge.'
   },
   {
     id: 'pricing-13',
     category: 'pricing',
-    question: 'Do you offer senior citizen, blue light, or NHS discounts?',
-    answer: 'Yes! We offer a 10% discount for NHS staff, emergency services workers, and senior citizens aged 65+. Mention this when booking.'
+    question: 'Do you charge a surcharge for paying by card or out-of-hours booking?',
+    answer: 'No card surcharge applies. All base fees (£95 wasp / £160 hornet / £110 commercial) and any height (+£40) or out-of-hours (+£45) options are agreed upfront before attendance.'
   },
   {
     id: 'pricing-14',
     category: 'pricing',
-    question: 'Do you provide written receipts and official VAT invoices?',
-    answer: 'Yes. Upon completion of treatment, our technician issues a digital digital job sheet and VAT invoice via email for your records.'
+    question: 'Do you provide written job sheets and receipts?',
+    answer: 'Yes. You receive a written treatment summary detailing the area treated and product safety guidance ([[CONFIRM VAT INCLUSION]]).'
   },
   {
     id: 'pricing-15',
     category: 'pricing',
-    question: 'Are there hidden extra fees for weekend or bank holiday bookings?',
-    answer: 'No. All rates, including weekend or bank holiday visits, are quoted upfront before confirmation. What you see on your quote is what you pay.'
+    question: 'Are there hidden fees after arrival?',
+    answer: 'No. If site access differs from what was described (for example, a second nest or specialist roof access), the exact option is agreed with you before work begins.'
   },
 
   // ==========================================
@@ -324,8 +324,8 @@ export const faqs: FAQItem[] = [
   {
     id: 'identification-1',
     category: 'identification',
-    question: 'Do you destroy or kill honeybees?',
-    answer: 'No. Honeybees are valuable pollinators and protected under UK environmental guidelines. We do not spray honeybee hives. If you have honeybees, we can refer you to local beekeeping associations for safe live swarm collection and relocation.'
+    question: 'Do you destroy honeybees or bumblebees? Are bees legally protected in the UK?',
+    answer: 'Honeybees and common UK bumblebees are not legally protected under UK statute, yet they are vital pollinators and we do not destroy them. Accessible honeybee swarms are referred to local BBKA volunteer swarm collectors, and short-lived bumblebee/Tree Bumblebee nests are best left alone to finish naturally by late summer.'
   },
   {
     id: 'identification-2',
@@ -642,25 +642,25 @@ export const faqs: FAQItem[] = [
   {
     id: 'commercial-7',
     category: 'commercial',
-    question: 'How quickly can you dispatch a technician to a commercial emergency?',
-    answer: 'We offer a guaranteed 1-to-2-hour emergency dispatch option across London for urgent commercial situations impacting trade or public safety.'
+    question: 'How quickly can you attend an urgent commercial wasp problem?',
+    answer: 'We offer same-day service across London & South East borders, usually within 2–4 hours (often within the hour when a technician is nearby), starting from £110 for commercial properties.'
   },
   {
     id: 'commercial-8',
     category: 'commercial',
-    question: 'Are your exterminators BPCA/RSPH certified and DBS checked?',
-    answer: 'Yes. All our technicians hold British Pest Control Association (BPCA) or RSPH Level 2 qualifications, undergo regular CPD training, and carry enhanced DBS clearance.'
+    question: 'What qualifications and trade memberships do your technicians hold?',
+    answer: 'Technician qualifications ([[TECHNICIAN QUALIFICATIONS, e.g. RSPH Level 2 Award in Pest Management]]) and trade body details ([[BPCA member number / "none"]]) are provided openly in our business details and upon request.'
   },
   {
     id: 'commercial-9',
     category: 'commercial',
     question: 'Do you handle wasp issues for housing associations and property managers?',
-    answer: 'Yes. We manage multi-site portfolios for property managers, block management firms, and housing associations with centralized invoicing and SLA guarantees.'
+    answer: 'Yes. We manage multi-site requests for landlords, block managers, and commercial teams with clear written treatment summaries.'
   },
   {
     id: 'commercial-10',
     category: 'commercial',
     question: 'What public liability insurance coverage do you hold?',
-    answer: 'We maintain comprehensive £5,000,000 Public & Products Liability Insurance to protect client premises during all treatment operations.'
+    answer: 'Public liability cover details ([[£X public liability, insurer name]]) are available upon request before any commercial attendance.'
   }
 ];

@@ -4,191 +4,209 @@
  */
 
 import React from 'react';
-import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { Bug, Phone, Mail, Clock, HelpCircle, Globe } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { Bug, Phone, Mail, HelpCircle, MessageCircle } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { BUSINESS } from '../data/business';
 
 interface FooterProps {
-  onNavigate: (sectionId: string) => void;
+  onNavigate?: (sectionId: string) => void;
 }
 
-export default function Footer({ onNavigate }: FooterProps) {
+export default function Footer(_props: FooterProps) {
   const { t } = useLanguage();
-  const location = useLocation();
-  const navigate = useNavigate();
-
-  const handleItemClick = (id: string) => {
-    if (location.pathname === '/') {
-      onNavigate(id);
-    } else {
-      navigate(`/?section=${id}`);
-    }
-  };
 
   const coverageAreas = [
-    { label: 'South West London (SW)', code: 'sw' },
-    { label: 'South East London (SE)', code: 'se' },
-    { label: 'West London (W)', code: 'w' },
-    { label: 'East London (E)', code: 'e' },
-    { label: 'North London (N)', code: 'n' },
-    { label: 'Croydon & Surrey (CR)', code: 'cr' },
-    { label: 'Kingston & Surrey (KT)', code: 'kt' },
-    { label: 'Bromley & Kent (BR)', code: 'br' },
+    { label: 'South West London (SW)', path: '/zone/sw' },
+    { label: 'South East London (SE)', path: '/zone/se' },
+    { label: 'West London (W)', path: '/zone/w' },
+    { label: 'East London (E)', path: '/zone/e' },
+    { label: 'North London (N)', path: '/zone/n' },
+    { label: 'North West London (NW)', path: '/zone/nw' },
+    { label: 'Bromley & Kent Borders', path: '/location/bromley' },
+    { label: 'Croydon & Surrey Borders', path: '/location/croydon' },
+    { label: 'Kingston upon Thames', path: '/location/kingston' },
+    { label: 'Richmond & Kew', path: '/location/richmond' },
   ];
 
   return (
-    <footer className="bg-slate-950 text-white border-t border-slate-900 pt-16 pb-12">
+    <footer className="bg-slate-950 text-white border-t border-slate-900 pt-14 pb-24 lg:pb-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Upper Directory Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12 pb-12 border-b border-slate-900">
-          
-          {/* Logo & Callout */}
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-10 pb-10 border-b border-slate-900">
+          {/* Brand & Direct Contact */}
           <div className="space-y-4">
             <Link to="/" className="flex items-center gap-2">
-              <div className="bg-amber-500 p-2 rounded-lg">
+              <div className="bg-amber-500 p-1.5 rounded-lg">
                 <Bug className="text-slate-950 w-5 h-5" />
               </div>
-              <span className="text-base font-black uppercase tracking-tight text-white leading-none">
-                Wasp Nest Exterminators
+              <span className="text-base font-extrabold tracking-tight text-white">
+                {BUSINESS.name}
               </span>
             </Link>
-            <p className="text-xs text-slate-400 leading-relaxed font-semibold">
+            <p className="text-xs text-slate-400 leading-relaxed">
               {t('footer.desc')}
             </p>
-            <div className="pt-2 flex flex-col gap-2">
+            <div className="flex flex-col gap-2 text-xs font-semibold">
               <a
-                href="tel:02088198627"
-                className="inline-flex items-center gap-2 bg-slate-900 border border-slate-800 hover:border-slate-700 px-4 py-2.5 rounded-xl text-xs font-bold transition-all text-red-500 hover:text-red-400"
+                href={BUSINESS.phoneHref}
+                className="inline-flex items-center gap-2 bg-slate-900 border border-slate-800 hover:border-slate-700 px-3.5 py-2.5 rounded-xl text-red-400 hover:text-red-300 tabular-nums"
               >
-                <Phone className="w-3.5 h-3.5" />
-                Emergency Hotline: 020 8819 8627
+                <Phone className="w-3.5 h-3.5 shrink-0" />
+                {BUSINESS.phoneDisplay}
               </a>
               <a
-                href="mailto:info@waspnestexterminators.co.uk"
-                className="inline-flex items-center gap-2 bg-slate-900 border border-slate-800 hover:border-slate-700 px-4 py-2.5 rounded-xl text-xs font-bold transition-all text-amber-500 hover:text-amber-400"
+                href={`mailto:${BUSINESS.email}`}
+                className="inline-flex items-center gap-2 bg-slate-900 border border-slate-800 hover:border-slate-700 px-3.5 py-2.5 rounded-xl text-amber-400 hover:text-amber-300"
               >
-                <Mail className="w-3.5 h-3.5" />
-                info@waspnestexterminators.co.uk
+                <Mail className="w-3.5 h-3.5 shrink-0" />
+                {BUSINESS.email}
               </a>
               <a
-                href="https://www.waspnestexterminators.co.uk"
+                href={BUSINESS.whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-slate-900 border border-slate-800 hover:border-slate-700 px-4 py-2.5 rounded-xl text-xs font-bold transition-all text-slate-300 hover:text-white"
+                className="inline-flex items-center gap-2 bg-slate-900 border border-slate-800 hover:border-slate-700 px-3.5 py-2.5 rounded-xl text-emerald-400 hover:text-emerald-300"
               >
-                <Globe className="w-3.5 h-3.5" />
-                waspnestexterminators.co.uk
+                <MessageCircle className="w-3.5 h-3.5 shrink-0" />
+                WhatsApp Nest Photo Quote
               </a>
             </div>
           </div>
 
-          {/* Service options */}
-          <div className="space-y-4">
-            <h4 className="text-xs font-black uppercase tracking-widest text-slate-400">Services & Emergency</h4>
-            <ul className="space-y-2 text-xs font-bold text-slate-400">
+          {/* Services & Species */}
+          <div className="space-y-3.5">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-300">Services &amp; Species</h4>
+            <ul className="space-y-2 text-xs text-slate-400">
               <li>
-                <Link to="/service/wasp-nest-removal" className="hover:text-amber-500 transition-colors">
-                  Wasp Nest Eradication
+                <Link to="/service/wasp-nest-removal" className="hover:text-amber-400 transition-colors">
+                  Wasp Nest Removal (from £{BUSINESS.pricing.waspNestFrom})
                 </Link>
               </li>
               <li>
-                <Link to="/service/hornet-control" className="hover:text-amber-500 transition-colors">
-                  European Hornet Treatment
+                <Link to="/service/hornet-control" className="hover:text-amber-400 transition-colors">
+                  European Hornet Control (from £{BUSINESS.pricing.hornetNestFrom})
                 </Link>
               </li>
               <li>
-                <Link to="/service/emergency-removal" className="hover:text-red-400 text-red-400 font-extrabold transition-colors">
-                  24/7 Out-of-Hours Emergency Removal
+                <Link to="/service/emergency-removal" className="hover:text-amber-400 transition-colors">
+                  Same-Day &amp; Out-of-Hours Call-Out
                 </Link>
               </li>
               <li>
-                <Link to="/service/residential-control" className="hover:text-amber-500 transition-colors">
-                  Residential Home Control
+                <Link to="/service/residential-control" className="hover:text-amber-400 transition-colors">
+                  Residential Home &amp; Loft Service
                 </Link>
               </li>
               <li>
-                <Link to="/service/commercial-control" className="hover:text-amber-500 transition-colors">
-                  Commercial Business SLA
+                <Link to="/service/commercial-control" className="hover:text-amber-400 transition-colors">
+                  Commercial Wasp Control (from £{BUSINESS.pricing.commercialFrom})
                 </Link>
               </li>
               <li>
-                <Link to="/pest/honeybee" className="hover:text-amber-500 transition-colors">
-                  Live Honeybee Relocation
+                <Link to="/pest/asian-hornet" className="hover:text-amber-400 transition-colors">
+                  Asian Hornet ID &amp; NNSS Reporting
+                </Link>
+              </li>
+              <li>
+                <Link to="/pest/honeybee" className="hover:text-amber-400 transition-colors">
+                  Honeybee Swarm Advice (BBKA)
+                </Link>
+              </li>
+              <li>
+                <Link to="/pest/tree-bumblebee" className="hover:text-amber-400 transition-colors">
+                  Tree Bumblebee Guide
                 </Link>
               </li>
             </ul>
           </div>
 
-          {/* Coverage Zones */}
-          <div className="space-y-4">
-            <h4 className="text-xs font-black uppercase tracking-widest text-slate-400">Coverage Areas</h4>
-            <ul className="space-y-2 text-xs font-bold text-slate-400 grid grid-cols-1 gap-1">
+          {/* Coverage Areas */}
+          <div className="space-y-3.5">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-300">Coverage Hubs</h4>
+            <ul className="space-y-2 text-xs text-slate-400">
               {coverageAreas.map((area) => (
-                <li key={area.code}>
-                  <Link to={`/zone/${area.code}`} className="hover:text-amber-500 transition-colors">
-                    Wasp Control in {area.label.replace(' London', '')}
+                <li key={area.path}>
+                  <Link to={area.path} className="hover:text-amber-400 transition-colors">
+                    {area.label}
                   </Link>
                 </li>
               ))}
             </ul>
           </div>
 
-          {/* Guides, Blog & Knowledge */}
-          <div className="space-y-4">
-            <h4 className="text-xs font-black uppercase tracking-widest text-slate-400">Guides & Knowledge</h4>
-            <ul className="space-y-2 text-xs font-bold text-slate-400">
+          {/* Guides, First Aid & Legal */}
+          <div className="space-y-3.5">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-300">Guides &amp; Legal</h4>
+            <ul className="space-y-2 text-xs text-slate-400">
               <li>
-                <button onClick={() => handleItemClick('faqs')} className="hover:text-amber-500 transition-colors cursor-pointer text-left">
-                  Wasp Nest Prevention & Loft Sealing
-                </button>
+                <Link to="/sting-first-aid" className="hover:text-amber-400 transition-colors">
+                  Wasp Sting First Aid &amp; 999 Signs
+                </Link>
               </li>
               <li>
-                <button onClick={() => handleItemClick('faqs')} className="hover:text-amber-500 transition-colors cursor-pointer text-left">
+                <Link to="/guides/spot-queen-wasp-spring" className="hover:text-amber-400 transition-colors">
                   Queen Wasp Identification Guide
-                </button>
+                </Link>
               </li>
               <li>
-                <button onClick={() => handleItemClick('faqs')} className="hover:text-amber-500 transition-colors cursor-pointer text-left">
-                  Wasp Sting Emergency First-Aid
-                </button>
+                <Link to="/guides/wasp-nest-prevention-loft-sealing" className="hover:text-amber-400 transition-colors">
+                  Winter Wasp Proofing Checklist
+                </Link>
               </li>
               <li>
-                <button onClick={() => handleItemClick('estimator')} className="hover:text-amber-500 transition-colors cursor-pointer text-left">
-                  Instant Removal Price Estimator
-                </button>
+                <Link to="/guides/honeybee-vs-wasp-identification" className="hover:text-amber-400 transition-colors">
+                  Wasp vs Hornet vs Bee Comparison
+                </Link>
               </li>
               <li>
-                <button onClick={() => handleItemClick('coverage')} className="hover:text-amber-500 transition-colors cursor-pointer text-left">
-                  Live 670+ Postcode Checker
-                </button>
+                <Link to="/nest-location/loft" className="hover:text-amber-400 transition-colors">
+                  Loft &amp; Attic Wasp Treatment
+                </Link>
               </li>
               <li>
-                <p className="text-[11px] leading-relaxed font-semibold text-slate-500 mt-2">
-                  BPCA Codes of Practice, COSHH compliant & £5M public liability insured.
-                </p>
+                <Link to="/privacy-policy" className="hover:text-amber-400 transition-colors">
+                  Privacy Policy
+                </Link>
+              </li>
+              <li>
+                <Link to="/cookie-policy" className="hover:text-amber-400 transition-colors">
+                  Cookie Policy
+                </Link>
+              </li>
+              <li>
+                <Link to="/terms" className="hover:text-amber-400 transition-colors">
+                  Terms &amp; Guarantee
+                </Link>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  onClick={() => window.dispatchEvent(new Event('wne:open-cookie-settings'))}
+                  className="text-left hover:text-amber-400 transition-colors underline cursor-pointer"
+                >
+                  Cookie Settings
+                </button>
               </li>
             </ul>
           </div>
-
         </div>
 
-        {/* Lower Disclaimer Statement */}
-        <div className="grid md:grid-cols-12 gap-6 items-center pt-4">
-          
-          <div className="md:col-span-8 bg-slate-900 p-4 rounded-xl border border-slate-900 flex gap-3 text-xs text-slate-400 leading-normal">
-            <HelpCircle className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" />
-            <p className="font-semibold">
-              <strong>Environmental Conservation Policy:</strong> Wasp nests pose serious sting hazards and must be eradicated if nested in structural properties. However, honeybees are critical ecological elements and are protected. We adhere to safe, chemical-free rehoming solutions for honeybees and bumblebees.
+        {/* Legal & Bee Policy Disclosure */}
+        <div className="grid md:grid-cols-12 gap-6 items-start pt-2">
+          <div className="md:col-span-8 bg-slate-900/90 p-4 rounded-xl border border-slate-800/80 flex gap-3 text-xs text-slate-300 leading-relaxed">
+            <HelpCircle className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
+            <p>
+              <strong>UK Bee &amp; Invasive Species Policy:</strong> Honeybees and common bumblebees are not legally protected in the UK, but they are essential pollinators that we never treat with insecticide. Accessible honeybee swarms are referred to BBKA swarm collectors. Suspected Asian Hornets (<em>Vespa velutina</em>) must be reported to the UK NNSS / Asian Hornet Watch app rather than disturbed.
             </p>
           </div>
 
-          <div className="md:col-span-4 text-center md:text-right text-[11px] text-slate-500 font-bold uppercase tracking-wider">
-            © 2026 Wasp Nest Exterminators. {t('footer.rights')}
+          <div className="md:col-span-4 text-xs text-slate-400 space-y-1.5 md:text-right">
+            <p className="font-bold text-slate-200">© 2026 {BUSINESS.name}</p>
+            <p>Entity: {BUSINESS.legalEntity}</p>
+            <p>Base: {BUSINESS.registeredAddress}</p>
+            <p>Pricing / VAT: {BUSINESS.vatStatusNote}</p>
           </div>
-
         </div>
-
       </div>
     </footer>
   );

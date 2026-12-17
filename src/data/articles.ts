@@ -15,155 +15,148 @@ export interface Article {
   content: string[];
   keyTakeaways: string[];
   relatedServices: string[];
-  relatedLocations: string[];
+  relatedLocationPaths: string[];
 }
 
 export const articlesData: Article[] = [
   {
     id: 'spot-queen-wasp-spring',
-    title: 'How to Spot a Queen Wasp & Neutralise Spring Nests Early',
+    title: 'How to Spot a Queen Wasp & Handle Early Spring Nests',
     category: 'blog',
-    summary: 'Discover how to identify fertile queen wasps emerging from hibernation in March and April before a massive nest forms in your loft or garden.',
+    summary:
+      'Recognising overwintered queen wasps emerging between March and May helps prevent walnut-sized paper nests turning into 5,000-worker summer colonies in your loft or shed.',
     readTime: '4 min read',
-    author: 'Senior Exterminator Specialist',
+    author: 'Wasp Nest Exterminators Editorial Desk',
     date: '2026-04-12',
     keyTakeaways: [
-      'Queen wasps emerge from winter hibernation around April seeking wood fibre and sugar.',
-      'A golf-ball-sized spring nest contains only the single queen and 20–30 eggs.',
-      'Neutralising the queen in spring prevents a 5,000+ wasp swarm in August.'
+      'Queens wake between late March and May seeking dry weathered wood fibres and sheltered roof or shed cavities.',
+      'A walnut- or golf-ball-sized early spring nest holds only the queen and her first 20–30 brood cells.',
+      'Professional dust treatment of early nests stops late-summer swarm build-up in a single visit.',
     ],
     content: [
-      'Every spring (typically between late March and early May), fertile Queen wasps (Vespula vulgaris) awaken from winter hibernation behind tree bark, inside loft insulation, or beneath garden sheds. A single queen is responsible for founding an entire colony that can grow to over 5,000 aggressive workers by late summer.',
-      'In early spring, the queen is solitary. She spends her days gathering weathered wood fibres from garden fences, chewing them into a pulp with saliva to construct a small, walnut- to golf-ball-sized golf nest. She lays her first batch of 20 to 30 eggs inside this delicate paper envelope and personally feeds the hatching larvae until the first generation of female worker wasps matures.',
-      'If you spot a unusually large wasp (up to 20mm in length) flying deliberately around roof fascia boards, shed eaves, or air bricks in April, she is actively prospecting for a nest location. Early intervention during this 3-week window is the easiest way to prevent a major summer infestation on your property.',
-      'Professional exterminators use targeted dust formulations injected directly into early nest structures. Because the queen is present, destroying the primary nest at this stage guarantees total prevention for the remainder of the season.'
+      'Every spring between late March and early May, fertilised queen wasps (Vespula vulgaris and Vespula germanica) leave winter shelter behind loose bark, inside loft insulation, or under shed eaves. One surviving queen founds an entire colony that can reach 3,000–6,000 workers by August.',
+      'During those first few weeks, the queen works alone. She scrapes fine wood fibres from unpainted fences or garden benches, chewing them with saliva into grey or beige paper to build a walnut-sized envelope. Inside, she raises her first brood of sterile female workers.',
+      'Spotting a noticeably large queen (up to 20mm long) hovering slowly under porch soffits, air bricks, or shed rafters in April is an early sign she is scouting a nest spot. Once her first generation of workers hatches in June, she stays permanently inside laying eggs while daughters enlarge the comb.',
+      'Early nest treatment applies HSE/BPR-authorised professional insecticidal dust directly into the active entrance using extension lances, halting colony growth before summer heat arrives.',
     ],
     relatedServices: ['wasp-nest-removal', 'residential-control'],
-    relatedLocations: ['sw11', 'cr0', 'br1', 'tw9']
+    relatedLocationPaths: ['/zone/sw', '/location/croydon', '/location/bromley', '/location/richmond'],
   },
   {
     id: 'why-wasps-aggressive-autumn',
-    title: 'Why Wasps Become Extra Aggressive in Late Summer & Autumn',
+    title: 'Why Wasps Swarm Outdoor Food in Late Summer & Autumn',
     category: 'blog',
-    summary: 'Understand the biological sugar shift that turns docile worker wasps into relentless, aggressive food scavengers in August and September.',
+    summary:
+      'Understand the seasonal colony diet shift that turns protein-hunting summer wasps into persistent sugar scavengers around patios and orchards during August and September.',
     readTime: '5 min read',
-    author: 'Field Operations Controller',
+    author: 'Wasp Nest Exterminators Editorial Desk',
     date: '2026-08-01',
     keyTakeaways: [
-      'In early summer, worker wasps feed on sweet larval secretions inside the nest.',
-      'When the queen stops laying eggs in August, the internal sugar supply cuts off.',
-      'Unemployed workers starve and seek external sugar: fallen fruit, ice creams, and cider.'
+      'In May–July, worker wasps hunt caterpillars and aphids to feed developing larvae, receiving sweet secretions inside the nest in return.',
+      'Once new reproductive queens and drones emerge in late summer, larval sugar production ends.',
+      'Adult workers scatter outdoors seeking fallen fruit, sugary drinks, and bakery glazes until autumn frosts arrive.',
     ],
     content: [
-      'Many homeowners notice that wasps seem quiet and harmless in May and June, but suddenly become persistent, aggressive pests at outdoor dining tables and pub gardens in August and September. This is driven by a fascinating biological shift within the colony.',
-      'During spring and early summer, worker wasps are busy collecting protein (caterpillars, flies, spiders) to feed the growing larvae inside the nest. In return for this meat, the larvae secrete a sweet, carb-rich droplet of honeydew that feeds the adult workers. This symbiotic relationship keeps workers satisfied inside the nest.',
-      'However, by late August, the Queen wasp reaches the end of her egg-laying cycle and shifts to producing new reproductive queens and males. Once these new queens leave the nest to mate, the original queen stops producing larvae.',
-      'Suddenly, thousands of worker wasps find themselves "unemployed" and cut off from their primary larval sugar source. Starving and frantic for carbohydrates, they fly out in search of fermented fruit, sugary drinks, jam, and human food. This makes late-summer nests particularly dangerous, requiring immediate professional eradication.'
+      'Homeowners often wonder why wasps barely bother outdoor tables in June yet persistently circle drinks and barbecues in late August and September. The change follows a straightforward shift inside the nest’s lifecycle.',
+      'Throughout spring and mid-summer, foraging workers act as valuable garden predators—catching caterpillars, greenfly, and flies to feed hungry larvae inside the paper comb. In exchange, larvae produce a sweet sugary droplet that keeps adult workers fuelled.',
+      'By August, the queen stops laying worker eggs and raises a final generation of new virgin queens and male drones. Once those reproductive wasps leave to mate, no young larvae remain in the comb to supply sugar.',
+      'Cut off from their nest-based carbohydrate supply, redundant workers spend their remaining weeks scavenging fermenting fruit, cider, jam, and outdoor bins until cold autumn nights end the colony naturally. Old nests stay empty over winter and are never reused the following year.',
     ],
-    relatedServices: ['wasp-nest-removal', 'emergency-removal', 'commercial-control'],
-    relatedLocations: ['w1', 'sw1', 'se1', 'kt1']
+    relatedServices: ['wasp-nest-removal', 'commercial-control', 'emergency-removal'],
+    relatedLocationPaths: ['/zone/w', '/zone/sw', '/zone/se', '/location/kingston'],
   },
   {
     id: 'can-wasps-chew-through-drywall',
-    title: 'Can Wasps Chew Through Attic Drywall & Plasterboard?',
+    title: 'Can Wasps Chew Through Attic Plasterboard & Ceiling Lights?',
     category: 'blog',
-    summary: 'Learn why wasps nest in lofts and how their powerful mandibles can scrape through plasterboard, entering bedrooms through light fixtures.',
+    summary:
+      'Learn why expanding loft or wall-cavity colonies sometimes scrape through bedroom plasterboard and why you must never seal or spray the indoor hole.',
     readTime: '4 min read',
-    author: 'Structural Pest Inspector',
+    author: 'Wasp Nest Exterminators Editorial Desk',
     date: '2026-06-18',
     keyTakeaways: [
-      'Wasps use wood pulp to build nests and will scrape indoor plasterboard if space runs out.',
-      'Dampness or moisture behind walls weakens drywall, accelerating wasp breakthroughs.',
-      'Never attempt to tape over a hole or spray water, as wasps will swarm into the room.'
+      'Wasps collect wood fibre with powerful mandibles and readily chew softened ceiling plasterboard when a loft nest runs short of room.',
+      'Blocking an external roof gap or poking damp plasterboard patches often forces angry workers straight into bedrooms.',
+      'Professional dust treatment at the external entrance stops colony activity within 24–48 hours without cutting ceilings.',
     ],
     content: [
-      'One of the most alarming calls our emergency dispatch team receives is from homeowners who hear a persistent buzzing or scraping sound inside a bedroom ceiling, followed by wasps suddenly appearing through downlights or cracked plaster.',
-      'Wasp nests inside lofts or cavity walls often expand to the size of a beach ball. As space tightens, worker wasps continually scrape away surrounding materials to expand their comb structure. If a nest abuts plasterboard or ceiling drywall, their powerful mandibles can gradually wear down the board until only a wafer-thin layer of paint remains.',
-      'If you notice a damp-looking brown spot on your ceiling or hear rustling overhead, DO NOT poke it, spray standard aerosol into it, or attempt to seal it with duct tape. Aggressive wasps will panic and chew through the weakened drywall within minutes, releasing hundreds of angry wasps into your living room.',
-      'Our BPCA-certified technicians use long-reach micro-lance injection systems to deliver high-potency insecticidal dust through tiny external entry points without disrupting ceiling structures.'
+      'Hearing faint scratching or dry paper-rustling above a bedroom ceiling is one of the clearest warnings of an expanding loft wasp nest. As worker numbers grow past several thousand in July and August, colonies steadily enlarge their paper outer wall.',
+      'If a nest sits tightly between joists against ceiling plasterboard, or someone blocks an outside fascia gap with expanding foam, wasps look for extra space or an alternative exit. Their mandibles scrape right through cardboard backing and damp gypsum until single workers begin dropping through downlights or hairline ceiling cracks.',
+      'Never poke the soft spot, tape over a spotlight gap, or fire retail fly spray through the ceiling rose—trapped, agitated wasps chew an exit hole wider within minutes.',
+      'Instead, keep the internal door shut with lights off, leave the outdoor entry open, and arrange targeted insecticidal dust application into the outside flight entrance. Returning foragers carry dust inside and activity normally stops within 24–48 hours.',
     ],
     relatedServices: ['emergency-removal', 'wasp-nest-removal', 'residential-control'],
-    relatedLocations: ['en5', 'ha0', 'ub1', 'da1']
+    relatedLocationPaths: ['/nest-location/loft', '/nest-location/wall-cavity', '/location/barnet', '/location/harrow'],
   },
   {
     id: 'wasp-nest-prevention-loft-sealing',
-    title: 'Wasp Nest Prevention & Attic Sealing Master Checklist',
+    title: 'Winter & Early-Spring Wasp Proofing Checklist for Homes',
     category: 'prevention',
-    summary: 'A comprehensive, step-by-step guide to pest-proofing your roof eaves, soffits, air bricks, and garden sheds before spring nesting season.',
-    readTime: '6 min read',
-    author: 'Preventive Safety Director',
+    summary:
+      'Practical autumn and winter maintenance steps—from air-brick mesh to fascia sealing—to reduce new queens entering your loft or cavity walls next spring.',
+    readTime: '5 min read',
+    author: 'Wasp Nest Exterminators Editorial Desk',
     date: '2026-03-05',
     keyTakeaways: [
-      'Install fine stainless steel mesh (1mm) over all exterior air bricks and soffit vents.',
-      'Seal gaps around roof tiles, fascia boards, and chimney flashing with outdoor silicone sealant.',
-      'Keep compost bins tightly covered and clear fallen apples from garden lawns in autumn.'
+      'Only carry out sealing and proofing between November and March when old nests are abandoned and empty.',
+      'Fit 1mm stainless steel mesh over terracotta air bricks so ventilation continues while queens are excluded.',
+      'Check mortar pointing under ridge tiles, lead dormer flashings, and shed roof felt before late March.',
     ],
     content: [
-      'Preventing wasps from founding a nest on your property is far easier and safer than removing a fully established colony. By taking proactive exclusion steps in late winter or early spring, you can effectively shield your home from seasonal infestations.',
-      'Step 1: Inspect External Air Bricks & Soffit Vents. Wasps require an entry hole of only 5mm to gain access to warm, dry attic insulation. Installing 1mm stainless steel wire mesh over external air bricks prevents queens from entering while preserving ventilation.',
-      'Step 2: Check Roof Fascia Boards & Gutters. Look for rotted timber, loose mortar beneath ridge tiles, or gaps around lead flashing. Fill small crevices with exterior grade silicone caulk or expanding foam with copper mesh.',
-      'Step 3: Secure Sheds & Garages. Outbuildings with unsealed wooden doors or gaps in felt roofing are prime targets for spring queens. Inspect interior corners monthly between April and June.',
-      'Step 4: Outdoor Food & Waste Management. Store household rubbish in sealed wheelie bins with tight-fitting lids. In late summer, pick up fallen fruit under garden apple or pear trees daily.'
+      'Because existing wasp colonies die off after autumn frosts and fertilised queens spend winter hibernating elsewhere before prospecting fresh sites in April, winter is the single safe window to wasp-proof a house.',
+      '1. Fit stainless mesh to air bricks: Keep sub-floor airflow clear while covering open louvre terracotta bricks with fine corrosion-resistant mesh.',
+      '2. Inspect fascias and bargeboards: Repair split timber joints, slipped soffit boards, and missing plastic bird-comb fillers under lowest-course roof tiles.',
+      '3. Maintain shed and garage doors: Replace rotten shed apex felt and brush strips along timber door frames before March.',
+      '4. Never block an active summer hole: Sealing an entry while workers are still flying forces wasps deeper indoors into cavity walls or ceilings.',
     ],
     relatedServices: ['residential-control', 'wasp-nest-removal'],
-    relatedLocations: ['sw19', 'tw9', 'sm1', 'me14']
+    relatedLocationPaths: ['/nest-location/roof-soffit', '/nest-location/wall-cavity', '/location/wimbledon', '/location/richmond'],
   },
   {
     id: 'honeybee-vs-wasp-identification',
-    title: 'Honeybee vs Common Wasp vs Hornet Identification Guide',
+    title: 'How to Tell Wasps, European Hornets, Asian Hornets & Bees Apart',
     category: 'prevention',
-    summary: 'Learn the exact visual, nesting, and behavioral differences to quickly identify insects and determine whether eco-relocation or eradication is required.',
+    summary:
+      'Side-by-side visual guide to separating Common Wasps, European Hornets, non-native Asian Hornets (reportable via NNSS), Honeybees, and Tree Bumblebees.',
     readTime: '5 min read',
-    author: 'Entomology & Conservation Advisor',
+    author: 'Wasp Nest Exterminators Editorial Desk',
     date: '2026-05-20',
     keyTakeaways: [
-      'Common Wasps have bright yellow and black stripes, smooth shiny bodies, and thin waists.',
-      'Honeybees have golden-brown furry bodies, rounded abdomens, and duller coloration.',
-      'European Hornets are substantially larger (up to 35mm) with distinct reddish-orange abdomens.'
+      'Common & German Wasps have bright yellow-and-black shiny bands, hairless waists, and papery wood-pulp nests.',
+      'Honeybees and bumblebees are not legally protected in the UK, yet they are vital pollinators that we never kill.',
+      'Dark velvety Asian Hornets with bright yellow legs must be reported via the Asian Hornet Watch app or NNSS.',
     ],
     content: [
-      'Accurately identifying the flying insects on your property is crucial for environmental safety and law compliance. While wasps and hornets are aggressive pests that require prompt eradication when nesting near humans, Honeybees and Bumblebees are protected pollinators.',
-      'Visual Appearance comparison:',
-      '• Common Wasp (Vespula vulgaris): Bright lemon-yellow and black stripes, narrow waist ("wasp waist"), hairless shiny body, long clear wings.',
-      '• Honeybee (Apis mellifera): Smaller, fuzzy golden-brown thorax, dark brown bands on abdomen, short legs with pollen baskets.',
-      '• European Hornet (Vespa crabro): Large (25–35mm), deep orange/reddish head and upper body, brown and yellow striped lower abdomen.',
-      'Nesting Comparison:',
-      '• Wasps build grey/tan paper nests made from chewed wood pulp in lofts, walls, or underground holes.',
-      '• Honeybees construct golden wax combs inside tree hollows or chimneys and may form tight swarms on tree branches.',
-      '• Hornets build large papery nests in hollow trees, attics, or high barn rafters.'
+      'Correctly identifying the flying insect around your property avoids harming harmless garden pollinators and spots reportable invasive species promptly.',
+      '• Common & German Wasps (Vespula vulgaris / germanica): 12–17mm, bright lemon-yellow and black stripes, shiny largely hairless body, pinched waist. Active April–October.',
+      '• European Hornet (Vespa crabro): 25–35mm, chestnut reddish-brown head and thorax, amber-yellow striped lower abdomen, brown legs.',
+      '• Asian Hornet (Vespa velutina): Invasive non-native predator — dark velvety black thorax/abdomen, single bright orange-yellow band near the tail, and bright yellow lower legs. Report sightings immediately via the Asian Hornet Watch app or NNSS.',
+      '• Honeybee (Apis mellifera) & Bumblebees (Bombus spp.): Furry rounded bodies, amber-brown or white/orange-tailed bands. Neither honeybees nor common bumblebees are legally protected in the UK, yet we never destroy bees—honeybee swarms are referred to local BBKA swarm collectors and short-lived bumblebees (including Tree Bumblebees in bird boxes) are best left undisturbed.',
     ],
     relatedServices: ['wasp-nest-removal', 'hornet-control'],
-    relatedLocations: ['br1', 'cr0', 'kt1', 'wd17']
+    relatedLocationPaths: ['/pest/asian-hornet', '/pest/tree-bumblebee', '/pest/honeybee', '/pest/hornet'],
   },
   {
     id: 'emergency-sting-anaphylaxis-protocol',
-    title: 'Emergency Wasp Sting Response & First-Aid Protocol',
+    title: 'Wasp & Hornet Sting First Aid & Anaphylaxis Response',
     category: 'emergency',
-    summary: 'Crucial emergency medical steps for handling multiple wasp stings, recognizing anaphylactic shock symptoms, and securing immediate assistance.',
+    summary:
+      'Practical NHS-aligned guidance on caring for normal local sting swelling versus recognising red-flag anaphylaxis symptoms and calling 999.',
     readTime: '4 min read',
-    author: 'First-Aid Medical Safety Lead',
+    author: 'Wasp Nest Exterminators Safety Note',
     date: '2026-07-10',
     keyTakeaways: [
-      'Unlike bees, wasps can sting multiple times without losing their stinger or dying.',
-      'Signs of anaphylaxis include swelling of throat/tongue, difficulty breathing, dizziness, and hives.',
-      'If severe allergic reaction signs appear, call 999 or 112 immediately for emergency paramedics.'
+      'Wasps and hornets have smooth stingers and can sting repeatedly without dying.',
+      'Standard local redness/swelling is cooled with a clean cold compress and soothing creams or pharmacist-advised antihistamines.',
+      'Call 999 immediately for breathing difficulty, throat/tongue swelling, dizziness, fainting, or spreading hives.',
     ],
     content: [
-      'Wasp stings are deeply painful due to the complex proteins and peptide toxins contained in their venom. For most people, a single sting causes localized pain, redness, and minor swelling that subsides within 24 to 48 hours.',
-      'However, for individuals with bee or wasp venom hypersensitivity, a sting can trigger a life-threatening systemic allergic reaction known as anaphylaxis within minutes.',
-      'Immediate First-Aid Steps for Normal Stings:',
-      '1. Wash the sting site thoroughly with clean water and mild soap.',
-      '2. Apply a cold compress or ice pack wrapped in a cloth for 10-15 minutes to reduce localized swelling.',
-      '3. Take an over-the-counter oral antihistamine (e.g. cetirizine or loratadine) to suppress swelling.',
-      '4. Apply hydrocortisone cream or calamine lotion to soothe itching.',
-      'RED FLAG SIGNS — Call 999 Immediately:',
-      '• Swelling of the lips, tongue, throat, or mouth.',
-      '• Difficulty swallowing or tightness in the throat.',
-      '• Shortness of breath, wheezing, or coughing.',
-      '• Dizziness, rapid heart rate, or feeling faint.',
-      '• Widespread rash, hives, or pale, clammy skin.'
+      'Most wasp and hornet stings cause a sharp initial sting followed by an itchy, swollen red patch that settles within a couple of days. However, rapid first aid and knowing severe allergy signs matter whenever children or multiple stings are involved.',
+      'Routine mild reaction care: Move calmly indoors away from the flight line, wash the skin with soap and water, apply an ice pack wrapped in a cloth for 10–15 minutes, elevate a stung limb, and ask a pharmacist about oral antihistamines or hydrocortisone cream.',
+      'Emergency red flags — call 999 straight away: swelling of the lips, face, tongue, or throat; noisy breathing, wheezing, or trouble swallowing; dizziness, collapse, pale clammy skin, or a rapidly spreading hive rash. Help the casualty use their prescribed adrenaline auto-injector (such as EpiPen or Jext) if one is carried while waiting for paramedics.',
+      'Read our full dedicated Sting First Aid guide page for complete step-by-step instructions.',
     ],
     relatedServices: ['emergency-removal', 'wasp-nest-removal'],
-    relatedLocations: ['w1', 'sw11', 'e1', 'n1']
-  }
+    relatedLocationPaths: ['/sting-first-aid', '/service/emergency-removal', '/pest/wasp', '/pest/hornet'],
+  },
 ];

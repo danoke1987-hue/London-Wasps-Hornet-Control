@@ -4,9 +4,12 @@
  */
 
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { checkPostcodeCoverage } from '../data/postcodes';
+import { resolveOutcodeToHub, getHubPath } from '../data/locations';
+import { BUSINESS } from '../data/business';
 import { PostcodeResult } from '../types';
-import { MapPin, ShieldCheck, Clock, Users, Navigation, AlertCircle, Phone, HelpCircle } from 'lucide-react';
+import { MapPin, ShieldCheck, Clock, Navigation, AlertCircle, ArrowRight } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import LondonMap from './LondonMap';
 
@@ -15,20 +18,55 @@ interface CoverageCheckerProps {
   onNavigate: (sectionId: string) => void;
 }
 
-export const coreBoroughs = [
-  'City of London', 'Westminster', 'Kensington & Chelsea', 'Hammersmith & Fulham', 'Wandsworth',
-  'Lambeth', 'Southwark', 'Tower Hamlets', 'Hackney', 'Islington', 'Camden', 'Brent', 'Ealing',
-  'Hounslow', 'Richmond', 'Kingston', 'Merton', 'Sutton', 'Croydon', 'Bromley', 'Lewisham',
-  'Greenwich', 'Bexley', 'Havering', 'Barking', 'Redbridge', 'Newham', 'Waltham Forest',
-  'Haringey', 'Enfield', 'Barnet', 'Harrow', 'Hillingdon'
+export const coreBoroughs: Array<{ name: string; outcode: string }> = [
+  { name: 'City of London', outcode: 'EC2A' },
+  { name: 'Westminster', outcode: 'SW1A' },
+  { name: 'Kensington & Chelsea', outcode: 'SW3' },
+  { name: 'Hammersmith & Fulham', outcode: 'W6' },
+  { name: 'Wandsworth', outcode: 'SW11' },
+  { name: 'Lambeth', outcode: 'SE11' },
+  { name: 'Southwark', outcode: 'SE1' },
+  { name: 'Tower Hamlets', outcode: 'E1' },
+  { name: 'Hackney', outcode: 'E8' },
+  { name: 'Islington', outcode: 'N1' },
+  { name: 'Camden', outcode: 'NW1' },
+  { name: 'Brent', outcode: 'NW10' },
+  { name: 'Ealing', outcode: 'W5' },
+  { name: 'Hounslow', outcode: 'TW3' },
+  { name: 'Richmond', outcode: 'TW9' },
+  { name: 'Kingston', outcode: 'KT1' },
+  { name: 'Merton', outcode: 'SW19' },
+  { name: 'Sutton', outcode: 'SM1' },
+  { name: 'Croydon', outcode: 'CR0' },
+  { name: 'Bromley', outcode: 'BR1' },
+  { name: 'Lewisham', outcode: 'SE13' },
+  { name: 'Greenwich', outcode: 'SE10' },
+  { name: 'Bexley', outcode: 'DA6' },
+  { name: 'Havering', outcode: 'RM1' },
+  { name: 'Barking & Dagenham', outcode: 'IG11' },
+  { name: 'Redbridge', outcode: 'IG1' },
+  { name: 'Newham', outcode: 'E15' },
+  { name: 'Waltham Forest', outcode: 'E17' },
+  { name: 'Haringey', outcode: 'N8' },
+  { name: 'Enfield', outcode: 'EN1' },
+  { name: 'Barnet', outcode: 'EN5' },
+  { name: 'Harrow', outcode: 'HA1' },
+  { name: 'Hillingdon', outcode: 'UB8' },
 ];
 
-export const homeCounties = [
-  'Surrey (Croydon, Kingston, Guildford, Sutton, Surrey Downs)',
-  'Kent (Bromley, Dartford, Orpington, Sevenoaks)',
-  'Essex (Romford, Ilford, Brentwood, Chigwell, Loughton)',
-  'Hertfordshire (Watford, Enfield, Barnet, St Albans, Cheshunt)',
-  'Berkshire / Buckinghamshire Borders (Slough, Windsor, Heathrow)'
+export const homeCountyHubs = [
+  { label: 'Bromley & Orpington (BR)', path: '/location/bromley' },
+  { label: 'Croydon & Purley (CR)', path: '/location/croydon' },
+  { label: 'Kingston & Surbiton (KT)', path: '/location/kingston' },
+  { label: 'Richmond & Kew (TW9–TW10)', path: '/location/richmond' },
+  { label: 'Epsom & Ewell (KT17–KT19)', path: '/location/epsom' },
+  { label: 'Watford & Bushey (WD)', path: '/location/watford' },
+  { label: 'St Albans Borders (AL)', path: '/location/st-albans' },
+  { label: 'Guildford & Woking (GU)', path: '/location/guildford' },
+  { label: 'Dartford & Bexley (DA)', path: '/location/dartford' },
+  { label: 'Sevenoaks & Kent (TN)', path: '/location/sevenoaks' },
+  { label: 'Ilford & Redbridge (IG)', path: '/location/ilford' },
+  { label: 'Slough & Windsor (SL)', path: '/location/slough' },
 ];
 
 export default function CoverageChecker({ initialPostcode, onNavigate }: CoverageCheckerProps) {
@@ -37,62 +75,48 @@ export default function CoverageChecker({ initialPostcode, onNavigate }: Coverag
   const [result, setResult] = useState<PostcodeResult | null>(null);
   const [hasSearched, setHasSearched] = useState(false);
 
-  const handleSearch = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (postcode.trim()) {
-      const res = checkPostcodeCoverage(postcode);
-      setResult(res);
-      setHasSearched(true);
-    }
-  };
-
-  const handleBoroughClick = (borough: string) => {
-    // Generate a reasonable mock prefix based on the borough
-    let prefix = 'SW11';
-    if (borough.includes('Croydon')) prefix = 'CR0';
-    if (borough.includes('Richmond')) prefix = 'TW9';
-    if (borough.includes('Enfield')) prefix = 'EN1';
-    if (borough.includes('Bromley')) prefix = 'BR1';
-    if (borough.includes('Kensington')) prefix = 'W8';
-    if (borough.includes('Greenwich')) prefix = 'SE10';
-    if (borough.includes('Camden')) prefix = 'NW1';
-    if (borough.includes('Islington')) prefix = 'N1';
-
-    setPostcode(prefix);
-    const res = checkPostcodeCoverage(prefix);
-    setResult(res);
+  const runPostcodeLookup = (value: string) => {
+    const clean = value.trim();
+    if (!clean) return;
+    setPostcode(clean);
+    setResult(checkPostcodeCoverage(clean));
     setHasSearched(true);
   };
+
+  const handleSearch = (e: React.FormEvent) => {
+    e.preventDefault();
+    runPostcodeLookup(postcode);
+  };
+
+  const matchedHub = result?.isCovered ? resolveOutcodeToHub(result.postcode) : null;
 
   return (
     <section id="coverage" className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Title */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-xs font-bold text-amber-600 uppercase tracking-widest mb-3">
-            {t('nav.coverage')}
-          </h2>
-          <h3 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
+        <div className="text-center max-w-3xl mx-auto mb-14">
+          <span className="text-xs font-bold text-amber-700 uppercase tracking-widest block mb-2">
+            Service Area Lookup
+          </span>
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
             {t('coverage.title')}
-          </h3>
-          <p className="mt-4 text-base text-slate-600 font-medium">
+          </h2>
+          <p className="mt-3 text-base text-slate-600 leading-relaxed">
             {t('coverage.subtitle')}
           </p>
         </div>
 
-        {/* Outer Layout Grid */}
         <div className="grid lg:grid-cols-12 gap-8 items-start">
-          
-          {/* Left Column: Postcode Checker Form */}
-          <div className="lg:col-span-5 bg-slate-50 border border-slate-100 p-6 sm:p-8 rounded-2xl shadow-sm space-y-6">
-            <h4 className="text-xl font-bold text-slate-900 flex items-center gap-2">
-              <Navigation className="w-5 h-5 text-amber-500" />
-              {t('coverage.title')}
-            </h4>
-            <p className="text-xs text-slate-500 font-medium">
-              {t('coverage.subtitle')}
-            </p>
+          {/* Left Column: Postcode Checker */}
+          <div className="lg:col-span-5 bg-slate-50 border border-slate-200 p-6 sm:p-8 rounded-2xl space-y-6">
+            <div>
+              <h3 className="text-lg font-bold text-slate-900 flex items-center gap-2">
+                <Navigation className="w-5 h-5 text-amber-600" />
+                Enter Your Outcode or Postcode
+              </h3>
+              <p className="text-xs text-slate-500 mt-1">
+                Checks London districts (SW, SE, N, NW, E, W, EC, WC) and Home Counties towns.
+              </p>
+            </div>
 
             <form onSubmit={handleSearch} className="space-y-4" id="coverage-checker-form">
               <div>
@@ -103,15 +127,15 @@ export default function CoverageChecker({ initialPostcode, onNavigate }: Coverag
                   <input
                     type="text"
                     id="coverage-postcode-input"
-                    placeholder="e.g. SE10"
+                    placeholder="e.g. SE10, BR1, KT2"
                     value={postcode}
                     onChange={(e) => setPostcode(e.target.value)}
-                    className="flex-1 bg-white text-slate-900 border border-slate-200 focus:border-amber-500 rounded-xl px-4 py-3 text-base font-bold tracking-widest placeholder:text-slate-400 focus:ring-1 focus:ring-amber-500 uppercase outline-none"
+                    className="flex-1 bg-white text-slate-900 border border-slate-300 focus:border-amber-500 rounded-xl px-4 py-3 text-sm font-bold tracking-wider placeholder:text-slate-400 uppercase outline-none"
                     required
                   />
                   <button
                     type="submit"
-                    className="bg-slate-900 hover:bg-slate-800 text-white font-bold px-6 py-3 rounded-xl text-sm transition-colors cursor-pointer shrink-0"
+                    className="bg-slate-900 hover:bg-slate-800 text-white font-bold px-5 py-3 rounded-xl text-sm transition-colors cursor-pointer shrink-0"
                   >
                     {t('coverage.btnCheck')}
                   </button>
@@ -119,140 +143,141 @@ export default function CoverageChecker({ initialPostcode, onNavigate }: Coverag
               </div>
             </form>
 
-            {/* Coverage Result Board */}
             {hasSearched && result && (
               <div
-                className={`p-5 rounded-xl border animate-fade-in ${
+                className={`p-5 rounded-xl border ${
                   result.isCovered
-                    ? 'bg-emerald-500/5 border-emerald-500/20 text-emerald-950'
-                    : 'bg-red-500/5 border-red-500/20 text-red-950'
+                    ? 'bg-emerald-50/70 border-emerald-200 text-emerald-950'
+                    : 'bg-red-50/70 border-red-200 text-red-950'
                 }`}
                 id="coverage-search-result"
               >
-                {result.isCovered ? (
+                {result.isCovered && matchedHub ? (
                   <div className="space-y-4">
                     <div className="flex items-start gap-3">
-                      <ShieldCheck className="w-6 h-6 text-emerald-600 shrink-0 mt-0.5" />
+                      <ShieldCheck className="w-5 h-5 text-emerald-700 shrink-0 mt-0.5" />
                       <div>
-                        <h5 className="font-extrabold text-sm uppercase tracking-wide text-emerald-800">
-                          Rapid Dispatch Available!
-                        </h5>
-                        <p className="text-xs font-semibold text-slate-600 mt-1">
-                          Postcode <strong className="text-slate-900">{result.postcode}</strong> is fully covered by our <strong className="text-slate-900">{result.regionName}</strong> unit.
+                        <h4 className="font-extrabold text-sm text-emerald-900">
+                          Area Covered: {result.postcode.toUpperCase()}
+                        </h4>
+                        <p className="text-xs text-slate-700 mt-1">
+                          Covered within our <strong>{matchedHub.name}</strong> ({matchedHub.parentRegion}) service area.
                         </p>
                       </div>
                     </div>
 
-                    <div className="grid grid-cols-2 gap-3 pt-3 border-t border-emerald-500/10">
-                      <div className="bg-white p-3 rounded-lg border border-emerald-500/5 text-center">
-                        <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-widest leading-none mb-1">Response Time</span>
-                        <span className="text-sm font-black text-slate-900 flex items-center justify-center gap-1">
-                          <Clock className="w-4 h-4 text-emerald-500" />
-                          ~{result.averageResponseTimeMin} mins
+                    <div className="grid grid-cols-2 gap-3 pt-3 border-t border-emerald-200/80 text-xs">
+                      <div className="bg-white p-3 rounded-lg border border-emerald-100">
+                        <span className="block text-[10px] font-bold text-slate-500 uppercase tracking-wider mb-1">
+                          Attendance Window
+                        </span>
+                        <span className="font-bold text-slate-900 flex items-center gap-1">
+                          <Clock className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                          {BUSINESS.responseTimeShort}
                         </span>
                       </div>
-                      <div className="bg-white p-3 rounded-lg border border-emerald-500/5 text-center">
-                        <span className="block text-[10px] font-bold text-slate-400 uppercase tracking-widest leading-none mb-1">Local Techs</span>
-                        <span className="text-sm font-black text-slate-900 flex items-center justify-center gap-1">
-                          <Users className="w-4 h-4 text-emerald-500" />
-                          {result.activeTechnicians} Active
+                      <div className="bg-white p-3 rounded-lg border border-emerald-100">
+                        <span className="block text-[10px] font-bold text-slate-500 uppercase tracking-wider mb-1">
+                          Wasp Treatment
+                        </span>
+                        <span className="font-bold text-slate-900 tabular-nums">
+                          From £{BUSINESS.pricing.waspNestFrom}
                         </span>
                       </div>
                     </div>
 
-                    <div className="bg-white/50 p-3 rounded-lg border border-emerald-500/5 text-xs text-slate-600">
-                      <strong>Nearest Hub:</strong> {result.nearestStation}
+                    <div className="space-y-2">
+                      <Link
+                        to={getHubPath(matchedHub)}
+                        className="w-full bg-slate-900 hover:bg-slate-800 text-amber-400 font-bold py-2.5 px-4 rounded-lg text-xs flex items-center justify-center gap-1.5 transition-colors"
+                      >
+                        <span>View {matchedHub.name} Local Guide</span>
+                        <ArrowRight className="w-3.5 h-3.5" />
+                      </Link>
+                      <button
+                        type="button"
+                        onClick={() => onNavigate('book')}
+                        className="w-full bg-emerald-700 hover:bg-emerald-600 text-white font-bold py-2.5 px-4 rounded-lg text-xs transition-colors cursor-pointer"
+                      >
+                        Request Quote for {result.postcode.toUpperCase()}
+                      </button>
                     </div>
-
-                    <button
-                      onClick={() => onNavigate('book')}
-                      className="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 px-4 rounded-lg text-xs tracking-wider uppercase transition-all text-center"
-                    >
-                      Book Priority Treatment Now
-                    </button>
                   </div>
                 ) : (
-                  <div className="space-y-4">
-                    <div className="flex items-start gap-3">
-                      <AlertCircle className="w-6 h-6 text-red-600 shrink-0 mt-0.5" />
+                  <div className="space-y-3">
+                    <div className="flex items-start gap-2.5">
+                      <AlertCircle className="w-5 h-5 text-red-700 shrink-0 mt-0.5" />
                       <div>
-                        <h5 className="font-extrabold text-sm uppercase tracking-wide text-red-800">
-                          Outside Primary Area
-                        </h5>
-                        <p className="text-xs font-semibold text-slate-600 mt-1">
-                          We do not currently operate rapid 1-hour dispatch in postcode <strong>{result.postcode}</strong>.
+                        <h4 className="font-extrabold text-sm text-red-900">
+                          Outside Standard Postcode List
+                        </h4>
+                        <p className="text-xs text-slate-700 mt-1 leading-relaxed">
+                          We could not match <strong>{result.postcode}</strong> automatically to our primary London &amp; Home Counties map. Call us to check whether a nearby technician is covering your border road.
                         </p>
                       </div>
                     </div>
-                    <p className="text-xs text-slate-500 leading-normal">
-                      However, we may be able to dispatch a scheduled crew within 24 hours, or refer you to an vetted partner. Contact our central helpline to request a custom booking.
-                    </p>
                     <a
-                      href="tel:02088198627"
-                      className="block text-center bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-4 rounded-lg text-xs tracking-wider uppercase transition-colors"
+                      href={BUSINESS.phoneHref}
+                      className="block text-center bg-red-600 hover:bg-red-500 text-white font-bold py-2.5 px-4 rounded-lg text-xs tabular-nums"
                     >
-                      Call Helpline: 020 8819 8627
+                      Call {BUSINESS.phoneDisplay}
                     </a>
                   </div>
                 )}
               </div>
             )}
 
-            {/* Quick Helper */}
-            <div className="bg-amber-500/5 p-4 rounded-xl border border-amber-500/10 space-y-2">
-              <span className="text-[10px] font-bold text-amber-800 uppercase tracking-widest block">No Service Charge Guarantee</span>
-              <p className="text-xs text-slate-600 leading-normal font-medium">
-                Unlike other services, if our technician arrives and identifies the swarm as honeybees that cannot be chemically treated, we will ONLY advise you on relocation. We put safety and bee protection first.
+            <div className="bg-amber-50 border border-amber-200/80 p-4 rounded-xl space-y-1.5">
+              <span className="text-xs font-bold text-amber-900 block">Bee Identification Policy</span>
+              <p className="text-xs text-slate-700 leading-relaxed">
+                Honeybees and bumblebees are not legally protected in the UK, though they are essential pollinators that we never exterminate. If your insects turn out to be honeybees, we refer accessible swarms to a local BBKA swarm collector.
               </p>
             </div>
           </div>
 
-          {/* Right Column: Visual Interactive Map & Zone List */}
+          {/* Right Column: Coverage Map & Links */}
           <div className="lg:col-span-7 space-y-8">
-            {/* Visual London Service Coverage Zones */}
-            <LondonMap onSelectPostcode={handleBoroughClick} />
+            <LondonMap onSelectPostcode={runPostcodeLookup} />
 
             <div className="border-t border-slate-100 pt-6">
-              <h4 className="text-lg font-bold text-slate-900 mb-3">Core Areas & Boroughs We Serve 24/7</h4>
-              <p className="text-sm text-slate-500 mb-4 font-medium">
-                We provide round-the-clock emergency support across all 33 boroughs of Greater London:
+              <h3 className="text-lg font-bold text-slate-900 mb-2">London Boroughs Covered</h3>
+              <p className="text-xs text-slate-500 mb-4">
+                Select a borough to test its outcode or visit the regional London page below:
               </p>
-              
-              {/* Interactive Borough Grid */}
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 max-h-48 overflow-y-auto pr-2 border border-slate-100 p-3 rounded-xl bg-slate-50 scrollbar-thin">
-                {coreBoroughs.map((borough) => (
+
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 max-h-52 overflow-y-auto pr-1 border border-slate-200 p-3 rounded-xl bg-slate-50">
+                {coreBoroughs.map((b) => (
                   <button
-                    key={borough}
-                    onClick={() => handleBoroughClick(borough)}
-                    className="text-left text-xs bg-white hover:bg-amber-50 text-slate-700 hover:text-amber-800 px-3 py-2.5 rounded-lg border border-slate-200/60 transition-colors font-semibold truncate cursor-pointer flex items-center gap-1.5"
-                    id={`btn-borough-${borough.replace(/\s+/g, '-').toLowerCase()}`}
+                    key={b.name}
+                    type="button"
+                    onClick={() => runPostcodeLookup(b.outcode)}
+                    className="text-left text-xs bg-white hover:bg-amber-50 text-slate-700 hover:text-amber-900 px-3 py-2 rounded-lg border border-slate-200 transition-colors font-semibold truncate cursor-pointer flex items-center gap-1.5"
+                    id={`btn-borough-${b.name.replace(/\s+/g, '-').toLowerCase()}`}
                   >
-                    <MapPin className="w-3 h-3 text-slate-400" />
-                    {borough}
+                    <MapPin className="w-3 h-3 text-slate-400 shrink-0" />
+                    <span className="truncate">{b.name}</span>
                   </button>
                 ))}
               </div>
             </div>
 
             <div>
-              <h4 className="text-lg font-bold text-slate-900 mb-3">Surrounding Home Counties Covered</h4>
-              <p className="text-sm text-slate-500 mb-4 font-medium">
-                We also dispatch our emergency specialist vehicles to border towns and major surrounding communities:
-              </p>
-              
-              <ul className="grid sm:grid-cols-2 gap-3 text-sm font-semibold text-slate-700">
-                {homeCounties.map((county, idx) => (
-                  <li key={idx} className="flex items-start gap-2">
-                    <span className="text-amber-500 shrink-0 mt-1">•</span>
-                    <span>{county}</span>
-                  </li>
+              <h3 className="text-lg font-bold text-slate-900 mb-2">Outer London &amp; Home Counties Hubs</h3>
+              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+                {homeCountyHubs.map((hub) => (
+                  <Link
+                    key={hub.path}
+                    to={hub.path}
+                    className="text-xs font-semibold text-slate-700 hover:text-amber-700 bg-slate-50 hover:bg-amber-50/50 border border-slate-200 rounded-lg px-3 py-2.5 flex items-center justify-between transition-colors"
+                  >
+                    <span className="truncate">{hub.label}</span>
+                    <ArrowRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+                  </Link>
                 ))}
-              </ul>
+              </div>
             </div>
           </div>
-
         </div>
-
       </div>
     </section>
   );

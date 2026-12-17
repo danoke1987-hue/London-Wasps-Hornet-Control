@@ -35,22 +35,22 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'nav.home': 'Home',
     'nav.services': 'Services',
     'nav.calculator': 'Cost Estimator',
-    'nav.languages': 'Languages 🌐',
+    'nav.languages': 'Languages',
     'nav.faqs': 'FAQs',
     'nav.reviews': 'Reviews',
-    'nav.callNow': 'Call Dispatcher',
+    'nav.callNow': 'Call Now',
     'nav.emergencyHotline': 'Emergency Hotline: 020 8819 8627',
     'nav.coverage': 'Postcode Coverage',
 
     // Hero Section
-    'hero.title': 'Professional Wasp & Hornet Nest Eradication',
-    'hero.subtitle': 'Certified local pest control technicians dispatching 24/7/365 across London & South East. 100% eradication guaranteed or your money back. Under 1 hour response time.',
-    'hero.tag': 'Emergency Dispatch Active • 24/7/365',
+    'hero.title': 'Wasp & Hornet Nest Removal Across London',
+    'hero.subtitle': 'Same-day wasp nest removal from £95 across London & the South East, usually within 2–4 hours — 48-hour follow-up guarantee included.',
+    'hero.tag': 'Same-Day Service Across London & South East',
     'hero.btnBook': 'Book Removal Online',
     'hero.btnCall': 'Call Emergency Hotline',
-    'hero.guarantee': '100% Elimination Guarantee',
-    'hero.certified': 'BPCA Certified',
-    'hero.insurance': '£5M Liability Cover',
+    'hero.guarantee': '48-Hour Follow-Up Guarantee',
+    'hero.certified': 'HSE/BPR Authorised Products',
+    'hero.insurance': 'Clear Upfront Pricing',
 
     // Quick Stats
     'stats.activeTechs': 'Active On-Call Techs',
@@ -61,16 +61,16 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'stats.safetyVal': 'Pet & Child Safe',
 
     // Pest Identifier
-    'pest.title': 'Identify the Threat',
-    'pest.subtitle': 'Different species require specific eradication methods. Select a type to see diagnostic details.',
+    'pest.title': 'Identify the Insect',
+    'pest.subtitle': 'Wasps, hornets, and bees behave differently. Check visual cues before booking.',
     'pest.select': 'Select Pest Category',
     'pest.wasp': 'Common Wasp',
     'pest.hornet': 'European Hornet',
     'pest.yellowjacket': 'Yellowjacket Wasp',
 
     // Coverage Checker
-    'coverage.title': 'Enter Postcode to Check Live Dispatch',
-    'coverage.subtitle': 'Check if we have an active patrol vehicle near your neighborhood right now.',
+    'coverage.title': 'Check We Cover Your Area',
+    'coverage.subtitle': 'Enter your postcode outcode (for example SW19, BR1, or CR0) to see coverage and local area guide.',
     'coverage.placeholder': 'Enter your outcode (e.g., SW19, GU1, KT12, SL4)',
     'coverage.btnCheck': 'Check Coverage',
     'coverage.dispatched': 'Technicians can arrive in average',
@@ -85,19 +85,19 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'calc.commercial': 'Commercial / Corporate',
     'calc.nestCount': 'Number of Active Nests',
     'calc.nestCountDesc': 'Additional nests are treated at highly discounted rates.',
-    'calc.urgency': 'Response Priority Level',
-    'calc.standard': 'Standard Same-Day (Within 24 Hours)',
-    'calc.emergency': 'Emergency Priority Dispatch (Under 1 Hour)',
+    'calc.urgency': 'Appointment Timing',
+    'calc.standard': 'Standard Daytime Appointment (Same-Day / Next-Day)',
+    'calc.emergency': 'Evening / Weekend Out-of-Hours Call-Out (+£45)',
     'calc.location': 'Nest Location & Height Access',
     'calc.lowGround': 'Ground Level / Low Access (Under 2m)',
     'calc.highRoof': 'High Elevation / Roof / Loft Cavity (Over 2m)',
     'calc.estTotal': 'Estimated Fixed Cost',
-    'calc.warrantyIncluded': 'Includes 100% eradication warranty & ecological safety assessment.',
+    'calc.warrantyIncluded': 'Includes 48-hour follow-up re-treatment guarantee on the treated nest.',
     'calc.bookWithEst': 'Book Online with this Estimate',
 
     // Booking Form
     'book.title': 'Request Same-Day Treatment',
-    'book.subtitle': 'Fill out the form below. Our regional controller will instantly assign the job to the closest technician in your postcode sector.',
+    'book.subtitle': 'Request a call-back or same-day quote below. We confirm exact arrival window and price before attendance.',
     'book.fullName': 'Your Full Name *',
     'book.phone': 'Primary Contact Phone *',
     'book.email': 'Email Address (For Invoice & Warranty) *',
@@ -123,27 +123,27 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'multi.interpreterText': 'When calling, simply request your language. We will connect with a professional telephone translator in under 60 seconds.',
 
     // Reviews
-    'reviews.title': '100% Verified Customer Reviews',
+    'reviews.title': 'Standards & Verified Feedback',
     'reviews.subtitle': 'Read testimonials from local homeowners and property managers who we saved from painful infestations.',
     'reviews.verified': 'Verified London Customer',
 
     // Footer
-    'footer.desc': 'Professional, certified wasp and hornet nest eradication services. Operating 24/7/365 across London, Surrey, Kent, Essex, Hertfordshire, and Berkshire.',
+    'footer.desc': 'Wasp and hornet nest treatment across London, Surrey, Kent, Essex, Hertfordshire, and Berkshire.',
     'footer.hours': 'Operating Hours: 24/7/365 Emergency Service',
-    'footer.disclaimer': 'All treatments comply strictly with COSHH regulations and health & safety standards. Professional wasp and hornet control technicians are BPCA-accredited.',
-    'footer.rights': 'All rights reserved. Professional Wasp & Hornet Nest Eradication Services.',
+    'footer.disclaimer': 'Treatments use HSE/BPR-authorised professional-use insecticides applied strictly to target wasp and hornet nests.',
+    'footer.rights': 'All rights reserved.',
 
     // County / Postcode Page
     'county.localHub': 'Local Dispatch Hub',
     'county.estArrival': 'Est. Arrival Time',
     'county.activeTechs': 'Active Specialists',
-    'county.warranty': 'Eradication Warranty',
-    'county.warrantyVal': '100% Safe',
+    'county.warranty': 'Follow-Up Guarantee',
+    'county.warrantyVal': '48h Re-Treat',
     'county.commitment': 'Our Coverage Commitment',
     'county.protocols': 'Service Protocols for this Location',
-    'county.bpca': 'BPCA Certified Technicians',
-    'county.bpcaDesc': 'Every specialist on call is fully qualified, trained in COSHH regulations, and carries £5M liability protection.',
-    'county.retreatment': '100% Re-treatment Guarantee',
+    'county.bpca': 'Trained Field Technicians',
+    'county.bpcaDesc': 'Technicians apply HSE/BPR-authorised insecticidal dust safely using protective gear and extendable lances.',
+    'county.retreatment': '48-Hour Follow-Up Guarantee',
     'county.retreatmentDesc': 'If active wasps are still present 48 hours after treatment, we return to re-dose the nest free of charge.',
     'county.ecological': 'Ecological Safeguards',
     'county.ecologicalDesc': 'We do not exterminate beneficial bee colonies. We offer dynamic rehoming alternatives for Honeybees and Bumblebees.'
@@ -153,7 +153,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'nav.home': 'Strona Główna',
     'nav.services': 'Usługi',
     'nav.calculator': 'Kalkulator Kosztów',
-    'nav.languages': 'Języki 🌐',
+    'nav.languages': 'Języki',
     'nav.faqs': 'Częste Pytania',
     'nav.reviews': 'Opinie',
     'nav.callNow': 'Zadzwoń do Dyspozytora',
@@ -167,8 +167,8 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'hero.btnBook': 'Zarezerwuj Usuwanie Online',
     'hero.btnCall': 'Zadzwoń na Infolinię Ratunkową',
     'hero.guarantee': '100% Gwarancja Likwidacji',
-    'hero.certified': 'Certyfikat BPCA',
-    'hero.insurance': '£5M Ubezpieczenie OC',
+    'hero.certified': 'Produkty HSE/BPR',
+    'hero.insurance': 'Jasny Cennik z Góry',
 
     // Quick Stats
     'stats.activeTechs': 'Aktywni Technicy na Dyżurze',
@@ -188,7 +188,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
 
     // Coverage Checker
     'coverage.title': 'Wpisz Kod Pocztowy, aby Sprawdzić Zasięg',
-    'coverage.subtitle': 'Sprawdź, czy w pobliżu Twojej okolicy znajduje się obecnie aktywny pojazd patrolowy.',
+    'coverage.subtitle': 'Sprawdź, czy w pobliżu Twojej okolicy znajduje się obecnie aktywny technik.',
     'coverage.placeholder': 'Wpisz swój kod pocztowy (np. SW19, GU1, KT12, SL4)',
     'coverage.btnCheck': 'Sprawdź Zasięg',
     'coverage.dispatched': 'Technicy mogą przyjechać średnio w',
@@ -248,7 +248,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     // Footer
     'footer.desc': 'Profesjonalne, certyfikowane usługi usuwania gniazd os i szerszeni. Działamy 24/7/365 w Londynie, Surrey, Kent, Essex, Hertfordshire i Berkshire.',
     'footer.hours': 'Godziny Pracy: Pogotowie Ratunkowe 24/7/365',
-    'footer.disclaimer': 'Wszystkie zabiegi są ściśle zgodne z przepisami COSHH oraz normami BHP. Profesjonalni technicy zwalczania os posiadają akredytację BPCA.',
+    'footer.disclaimer': 'Wszystkie zabiegi są ściśle zgodne z przepisami COSHH oraz normami BHP. Profesjonalni technicy zwalczania os stosują środki dopuszczone przez HSE/BPR.',
     'footer.rights': 'Wszelkie prawa zastrzeżone. Profesjonalne Usługi Usuwania Gniazd Os i Szerszeni.',
 
     // County / Postcode Page
@@ -259,8 +259,8 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'county.warrantyVal': '100% Bezpieczne',
     'county.commitment': 'Nasze Zobowiązanie do Zasięgu',
     'county.protocols': 'Protokoły Usług dla tej Lokalizacji',
-    'county.bpca': 'Technicy z Certyfikatem BPCA',
-    'county.bpcaDesc': 'Każdy specjalista na dyżurze posiada pełne kwalifikacje, przeszkolenie COSHH oraz ubezpieczenie OC na kwotę £5M.',
+    'county.bpca': 'Przeszkoleni Technicy',
+    'county.bpcaDesc': 'Każdy specjalista na dyżurze posiada pełne kwalifikacje, przeszkolenie COSHH oraz zestawy ochronne i lance.',
     'county.retreatment': '100% Gwarancji Ponownego Zabiegu',
     'county.retreatmentDesc': 'Jeśli po 48 godzinach od zabiegu osy nadal będą aktywne, wrócimy i bezpłatnie zneutralizujemy gniazdo.',
     'county.ecological': 'Zabezpieczenia Ekologiczne',
@@ -271,7 +271,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'nav.home': 'Inicio',
     'nav.services': 'Servicios',
     'nav.calculator': 'Calculadora de Costos',
-    'nav.languages': 'Idiomas 🌐',
+    'nav.languages': 'Idiomas',
     'nav.faqs': 'Preguntas Frecuentes',
     'nav.reviews': 'Opiniones',
     'nav.callNow': 'Llamar al Despachador',
@@ -285,8 +285,8 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'hero.btnBook': 'Reservar Eliminación Online',
     'hero.btnCall': 'Llamar a Línea de Emergencia',
     'hero.guarantee': 'Garantía de Eliminación del 100%',
-    'hero.certified': 'Certificado BPCA',
-    'hero.insurance': 'Cobertura de Responsabilidad de £5M',
+    'hero.certified': 'Productos Autorizados HSE/BPR',
+    'hero.insurance': 'Precios Transparentes',
 
     // Quick Stats
     'stats.activeTechs': 'Técnicos de Guardia Activos',
@@ -366,7 +366,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     // Footer
     'footer.desc': 'Servicios profesionales y certificados de erradicación de nidos de avispas y avispones. Operando 24/7/365 en todo Londres, Surrey, Kent, Essex, Hertfordshire y Berkshire.',
     'footer.hours': 'Horas de Operación: Servicio de Emergencia 24/7/365',
-    'footer.disclaimer': 'Todos los tratamientos cumplen estrictamente con las regulaciones COSHH y los estándares de salud y seguridad. Los técnicos de control de avispas están acreditados por la BPCA.',
+    'footer.disclaimer': 'Todos los tratamientos cumplen estrictamente con las regulaciones COSHH y los estándares de salud y seguridad. Los técnicos de control de avispas están autorizados según normativa vigente.',
     'footer.rights': 'Todos los derechos reservados. Servicios Profesionales de Erradicación de Avispas y Avispones.',
 
     // County / Postcode Page
@@ -377,7 +377,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'county.warrantyVal': '100% Seguro',
     'county.commitment': 'Nuestro Compromiso de Cobertura',
     'county.protocols': 'Protocolos de Servicio para esta Ubicación',
-    'county.bpca': 'Técnicos Certificados por la BPCA',
+    'county.bpca': 'Técnicos Cualificados',
     'county.bpcaDesc': 'Cada especialista de guardia está completamente calificado, capacitado en las regulaciones de COSHH y cuenta con una protección de responsabilidad de £5 millones.',
     'county.retreatment': 'Garantía del 100% de Re-tratamiento',
     'county.retreatmentDesc': 'Si las avispas activas siguen presentes 48 horas después del tratamiento, volveremos a aplicar la dosis en el nido de forma gratuita.',
@@ -389,7 +389,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'nav.home': 'মূল পাতা',
     'nav.services': 'সেবাসমূহ',
     'nav.calculator': 'খরচ হিসাবকারী',
-    'nav.languages': 'ভাষা সমূহ 🌐',
+    'nav.languages': 'ভাষা সমূহ',
     'nav.faqs': 'জিজ্ঞাস্য প্রশ্নাবলী',
     'nav.reviews': 'গ্রাহক মতামত',
     'nav.callNow': 'কল করুন',
@@ -403,7 +403,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'hero.btnBook': 'অনলাইনে বুক করুন',
     'hero.btnCall': 'জরুরী হটলাইনে কল করুন',
     'hero.guarantee': '১০০% নির্মূলের গ্যারান্টি',
-    'hero.certified': 'BPCA প্রত্যয়িত',
+    'hero.certified': 'HSE/BPR অনুমোদিত',
     'hero.insurance': '£৫M লাইবিলিটি কভার',
 
     // Quick Stats
@@ -484,7 +484,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     // Footer
     'footer.desc': 'পেশাদার, প্রত্যয়িত বোলতা এবং ভিমরুলের বাসা নির্মূল পরিষেবা। লন্ডন, সারে, কেন্ট, এসেক্স এবং বার্কশায়ার জুড়ে ২৪/৭/৩৬৫ কাজ করছে।',
     'footer.hours': 'কাজের সময়: ২৪/৭/৩৬৫ জরুরী পরিষেবা',
-    'footer.disclaimer': 'সমস্ত চিকিৎসা কঠোরভাবে COSHH প্রবিধান এবং স্বাস্থ্য ও নিরাপত্তা মান মেনে চলে। আমাদের টেকনিশিয়ানরা BPCA-অনুমোদিত।',
+    'footer.disclaimer': 'সমস্ত চিকিৎসা কঠোরভাবে COSHH প্রবিধান এবং স্বাস্থ্য ও নিরাপত্তা মান মেনে চলে। আমাদের টেকনিশিয়ানরা প্রশিক্ষিত টেকনিশিয়ান।',
     'footer.rights': 'সর্বস্বত্ব সংরক্ষিত। বোলতা ও ভিমরুল বাসা অপসারণ পরিষেবা।',
 
     // County / Postcode Page
@@ -495,7 +495,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'county.warrantyVal': '১০০% নিরাপদ',
     'county.commitment': 'আমাদের কভারেজ প্রতিশ্রুতি',
     'county.protocols': 'এই অবস্থানের জন্য পরিষেবা প্রোটোকল',
-    'county.bpca': 'BPCA প্রত্যয়িত টেকনিশিয়ান',
+    'county.bpca': 'HSE/BPR অনুমোদিত টেকনিশিয়ান',
     'county.bpcaDesc': 'ডিউটিতে থাকা প্রতিটি বিশেষজ্ঞ সম্পূর্ণ যোগ্য, COSHH প্রবিধানে প্রশিক্ষিত এবং £৫M দায় কভারেজ বহন করে।',
     'county.retreatment': '১০০% রি-ট্রিটমেন্ট গ্যারান্টি',
     'county.retreatmentDesc': 'চিকিৎসার ৪৮ ঘণ্টা পরেও যদি বোলতা সক্রিয় থাকে, তাহলে আমরা কোনো অতিরিক্ত চার্জ ছাড়াই বাসাটি পুনরায় ডোজ দিতে ফিরে আসব।',
@@ -507,7 +507,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'nav.home': 'હોમ પેજ',
     'nav.services': 'સેવાઓ',
     'nav.calculator': 'ખર્ચ ગણતરી પત્રક',
-    'nav.languages': 'ભાષાઓ 🌐',
+    'nav.languages': 'ભાષાઓ',
     'nav.faqs': 'વારંવાર પૂછાતા પ્રશ્નો',
     'nav.reviews': 'ગ્રાહક સમીક્ષા',
     'nav.callNow': 'ડિસ્પેચરને કૉલ કરો',
@@ -521,8 +521,8 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'hero.btnBook': 'ઓનલાઈન બુક કરો',
     'hero.btnCall': 'ઇમરજન્સી હેલ્પલાઇન પર કૉલ કરો',
     'hero.guarantee': '૧૦૦% નાબૂદી ગેરંટી',
-    'hero.certified': 'BPCA પ્રમાણિત',
-    'hero.insurance': '£5M જવાબદારી કવચ',
+    'hero.certified': 'HSE/BPR માન્ય',
+    'hero.insurance': 'સ્પષ્ટ કિંમત',
 
     // Quick Stats
     'stats.activeTechs': 'સક્રિય ટેકનિશિયન',
@@ -602,7 +602,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     // Footer
     'footer.desc': 'વ્યવસાયિક, પ્રમાણિત ભમરી અને મધમાખી નાબૂદી સેવાઓ. લંડન, સરે, કન્ટ, એસેક્સ અને બર્કશાયર પર ચોવીસ કલાક કાર્યરત.',
     'footer.hours': 'કામગીરીનો સમય: ૨૪/૭/૩૬૫ ઇમરજન્સી સેવા',
-    'footer.disclaimer': 'તમામ સારવાર COSHH નિયમો અને આરોગ્ય અને સુરક્ષા ધોરણોને આધીન છે. અમારા ટેકનિશિયનો BPCA માન્ય છે.',
+    'footer.disclaimer': 'તમામ સારવાર COSHH નિયમો અને આરોગ્ય અને સુરક્ષા ધોરણોને આધીન છે. અમારા ટેકનિશિયનો પ્રશિક્ષિત ટેકનિશિયન છે.',
     'footer.rights': 'સર્વાધિકાર સુરક્ષિત. વ્યવસાયિક ભમરી અને જંતુ નિયંત્રણ સેવાઓ.',
 
     // County / Postcode Page
@@ -613,8 +613,8 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'county.warrantyVal': '૧૦૦% સુરક્ષિત',
     'county.commitment': 'અમારી કવરેજ પ્રતિબદ્ધતા',
     'county.protocols': 'આ સ્થાન માટે સેવા પ્રોટોકોલ',
-    'county.bpca': 'BPCA પ્રમાણિત ટેકનિશિયન',
-    'county.bpcaDesc': 'દરેક નિષ્ણાત સંપૂર્ણ લાયકાત ધરાવે છે, COSHH નિયમોમાં પ્રશિક્ષિત છે અને £5M ની જવાબદારી વીમો ધરાવે છે.',
+    'county.bpca': 'HSE/BPR માન્ય ટેકનિશિયન',
+    'county.bpcaDesc': 'દરેક નિષ્ણાત સંપૂર્ણ લાયકાત ધરાવે છે, COSHH નિયમોમાં પ્રશિક્ષિત છે અને સુરક્ષા સાધનો ધરાવે છે.',
     'county.retreatment': '૧૦૦% મફત પુનઃ સારવારની ખાતરી',
     'county.retreatmentDesc': 'જો સારવારના ૪૮ કલાક પછી પણ જીવંત ભમરીઓ દેખાય, તો અમે મફતમાં ફરીથી સેવા પ્રદાન કરવા આવીશું.',
     'county.ecological': 'પર્યાવરણીય સુરક્ષા',
@@ -625,7 +625,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'nav.home': 'Accueil',
     'nav.services': 'Services',
     'nav.calculator': 'Estimateur de Prix',
-    'nav.languages': 'Langues 🌐',
+    'nav.languages': 'Langues',
     'nav.faqs': 'FAQs',
     'nav.reviews': 'Avis',
     'nav.callNow': 'Appeler le Répartiteur',
@@ -639,8 +639,8 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'hero.btnBook': 'Réserver en Ligne',
     'hero.btnCall': 'Appeler l\'Urgence 24h/24',
     'hero.guarantee': 'Garantie d\'Élimination à 100%',
-    'hero.certified': 'Certifié BPCA',
-    'hero.insurance': 'Responsabilité Civile 5M£',
+    'hero.certified': 'Produits agréés HSE/BPR',
+    'hero.insurance': 'Tarifs transparents',
 
     // Quick Stats
     'stats.activeTechs': 'Techniciens Actifs de Garde',
@@ -720,7 +720,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     // Footer
     'footer.desc': 'Services certifiés d\'élimination des nids de guêpes et de frelons. Interventions 24h/24, 7j/7 à Londres, Surrey, Kent, Essex, Hertfordshire et Berkshire.',
     'footer.hours': 'Horaires : Service d\'urgence 24h/24, 7j/7, 365 jours par an',
-    'footer.disclaimer': 'Tous les traitements respectent scrupuleusement la réglementation COSHH et les normes de santé et de sécurité. Les techniciens sont agréés BPCA.',
+    'footer.disclaimer': 'Tous les traitements respectent scrupuleusement la réglementation COSHH et les normes de santé et de sécurité. Les techniciens sont formés aux traitements ciblés.',
     'footer.rights': 'Tous droits réservés. Services Professionnels de Destruction de Nids de Guêpes et Frelons.',
 
     // County / Postcode Page
@@ -731,8 +731,8 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'county.warrantyVal': '100% Sûr',
     'county.commitment': 'Notre Engagement de Couverture',
     'county.protocols': 'Protocoles d\'Intervention pour ce Secteur',
-    'county.bpca': 'Techniciens Certifiés BPCA',
-    'county.bpcaDesc': 'Chaque spécialiste de garde est pleinement qualifié, formé aux réglementations COSHH et couvert par une assurance responsabilité civile de 5M£.',
+    'county.bpca': 'Techniciens qualifiés',
+    'county.bpcaDesc': 'Chaque spécialiste de garde est pleinement qualifié, formé aux réglementations COSHH et couvert par une équipement de protection complet.',
     'county.retreatment': 'Garantie de 100% de Ré-intervention Gratuite',
     'county.retreatmentDesc': 'Si des guêpes actives sont toujours présentes 48 heures après l’intervention, nous revenons gratuitement pour un second traitement.',
     'county.ecological': 'Mesures Écologiques de Sauvegarde',
@@ -743,7 +743,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'nav.home': 'Home',
     'nav.services': 'Servizi',
     'nav.calculator': 'Calcolatore Costi',
-    'nav.languages': 'Lingue 🌐',
+    'nav.languages': 'Lingue',
     'nav.faqs': 'Domande Frequenti',
     'nav.reviews': 'Recensioni',
     'nav.callNow': 'Chiama Operatore',
@@ -757,7 +757,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'hero.btnBook': 'Prenota Trattamento Online',
     'hero.btnCall': 'Chiama Linea Emergenza',
     'hero.guarantee': 'Garanzia Disinfestazione 100%',
-    'hero.certified': 'Certificazione BPCA',
+    'hero.certified': 'Prodotti autorizzati HSE/BPR',
     'hero.insurance': 'Copertura R.C. £5 Milioni',
 
     // Quick Stats
@@ -838,7 +838,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     // Footer
     'footer.desc': 'Servizi professionali e certificati di disinfestazione di nidi di vespe e calabroni. Operativi 24/7/365 a Londra, Surrey, Kent, Essex, Hertfordshire e Berkshire.',
     'footer.hours': 'Orario: Pronto Intervento Emergenze 24/7/365',
-    'footer.disclaimer': 'Tutti i trattamenti sono rigorosamente conformi alle normative COSHH e agli standard di salute e sicurezza. I tecnici sono certificati BPCA.',
+    'footer.disclaimer': 'Tutti i trattamenti sono rigorosamente conformi alle normative COSHH e agli standard di salute e sicurezza. I tecnici sono qualificati per interventi mirati.',
     'footer.rights': 'Tutti i diritti riservati. Servizi Professionali Disinfestazione Vespe e Calabroni.',
 
     // County / Postcode Page
@@ -849,8 +849,8 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'county.warrantyVal': '100% Sicuro',
     'county.commitment': 'La Nostra Promessa di Copertura',
     'county.protocols': 'Protocolli di Servizio per questa Località',
-    'county.bpca': 'Tecnici Certificati BPCA',
-    'county.bpcaDesc': 'Ogni specialista in servizio è pienamente qualificato, formato secondo le normative COSHH e coperto da polizza R.C. da £5M.',
+    'county.bpca': 'Tecnici qualificati',
+    'county.bpcaDesc': 'Ogni specialista in servizio è pienamente qualificato, formato secondo le normative COSHH e coperto da tariffe trasparenti.',
     'county.retreatment': 'Garanzia di 100% di Re-intervento Gratuito',
     'county.retreatmentDesc': 'Se le vespe attive sono ancora presenti 48 ore dopo il trattamento, torneremo per una disinfestazione gratuita.',
     'county.ecological': 'Misure di Salvaguardia Ecologica',
@@ -861,7 +861,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'nav.home': 'Início',
     'nav.services': 'Serviços',
     'nav.calculator': 'Calculadora de Custos',
-    'nav.languages': 'Idiomas 🌐',
+    'nav.languages': 'Idiomas',
     'nav.faqs': 'FAQs',
     'nav.reviews': 'Opiniões',
     'nav.callNow': 'Ligar para Despachante',
@@ -875,8 +875,8 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'hero.btnBook': 'Reservar Remoção Online',
     'hero.btnCall': 'Ligar para Linha de Emergência',
     'hero.guarantee': 'Garantia de Eliminação a 100%',
-    'hero.certified': 'Certificado BPCA',
-    'hero.insurance': 'Seguro de Responsabilidade Civil de £5M',
+    'hero.certified': 'Productos Autorizados HSE/BPR',
+    'hero.insurance': 'Preços Transparentes',
 
     // Quick Stats
     'stats.activeTechs': 'Técnicos de Plantão Ativos',
@@ -956,7 +956,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     // Footer
     'footer.desc': 'Serviços certificados e profissionais de erradicação de ninhos de vespas e vespões. Operando 24/7/365 em Londres, Surrey, Kent, Essex, Hertfordshire e Berkshire.',
     'footer.hours': 'Horário: Serviço de Emergência 24/7/365',
-    'footer.disclaimer': 'Todos os tratamentos cumprem estritamente os regulamentos COSHH e as normas de saúde e segurança. Os técnicos são credenciados pela BPCA.',
+    'footer.disclaimer': 'Todos os tratamentos cumprem estritamente os regulamentos COSHH e as normas de saúde e segurança. Os técnicos são autorizados segundo normas vigentes.',
     'footer.rights': 'Todos os direitos reservados. Serviços Profissionais de Eliminação de Vespas e Vespões.',
 
     // County / Postcode Page
@@ -967,8 +967,8 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'county.warrantyVal': '100% Seguro',
     'county.commitment': 'O Nosso Compromisso de Cobertura',
     'county.protocols': 'Protocolos de Serviço para esta Localidade',
-    'county.bpca': 'Técnicos Certificados pela BPCA',
-    'county.bpcaDesc': 'Cada especialista de plantão está totalmente qualificado, treinado em regulamentos de COSHH e possui cobertura de responsabilidade civil de £5M.',
+    'county.bpca': 'Técnicos Qualificados',
+    'county.bpcaDesc': 'Cada especialista de plantão está totalmente qualificado, treinado em regulamentos de COSHH e possui equipamento de proteção.',
     'county.retreatment': 'Garantia de Re-tratamento a 100% Gratuito',
     'county.retreatmentDesc': 'Se vespas ativas continuarem presentes 48 horas após o tratamento, retornaremos para reaplicar a dosagem gratuitamente.',
     'county.ecological': 'Salvaguardas Ecológicas',
@@ -979,7 +979,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'nav.home': 'Acasă',
     'nav.services': 'Servicii',
     'nav.calculator': 'Calculator Prețuri',
-    'nav.languages': 'Limbi 🌐',
+    'nav.languages': 'Limbi',
     'nav.faqs': 'Întrebări Frecvente',
     'nav.reviews': 'Recenzii',
     'nav.callNow': 'Sună Dispecerul',
@@ -993,7 +993,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'hero.btnBook': 'Rezervă Eliminare Online',
     'hero.btnCall': 'Sună la Linia de Urgență',
     'hero.guarantee': 'Garanție de Combatere 100%',
-    'hero.certified': 'Acreditat BPCA',
+    'hero.certified': 'Produse autorizate HSE/BPR',
     'hero.insurance': 'Asigurare R.C. de 5 Milioane £',
 
     // Quick Stats
@@ -1074,7 +1074,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     // Footer
     'footer.desc': 'Servicii autorizate și profesioniste pentru eliminarea cuiburilor de viespi și gărgăuni. Operăm 24/7/365 în Londra, Surrey, Kent, Essex, Hertfordshire și Berkshire.',
     'footer.hours': 'Program de lucru: Urgențe Non-Stop 24/7/365',
-    'footer.disclaimer': 'Toate intervențiile sunt realizate în deplină conformitate cu reglementările COSHH și standardele de siguranță. Tehnicienii sunt certificați BPCA.',
+    'footer.disclaimer': 'Toate intervențiile sunt realizate în deplină conformitate cu reglementările COSHH și standardele de siguranță. Tehnicienii sunt instruiți pentru intervenții sigure.',
     'footer.rights': 'Toate drepturile rezervate. Servicii Profesioniste Combatere Viespi și Gărgăuni.',
 
     // County / Postcode Page
@@ -1085,8 +1085,8 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'county.warrantyVal': '100% Sigur',
     'county.commitment': 'Angajamentul Nostru de Acoperire',
     'county.protocols': 'Protocoale de Serviciu pentru Această Locație',
-    'county.bpca': 'Tehnicieni Certificați BPCA',
-    'county.bpcaDesc': 'Fiecare tehnician de serviciu este pe deplin calificat, instruit conform normelor COSHH și deține o asigurare de răspundere civilă de 5M £.',
+    'county.bpca': 'Tehnicieni calificați',
+    'county.bpcaDesc': 'Fiecare tehnician de serviciu este pe deplin calificat, instruit conform normelor COSHH și deține o echipament complet de protecție.',
     'county.retreatment': 'Garanție 100% pentru Re-tratare Gratuită',
     'county.retreatmentDesc': 'Dacă viespile sunt în continuare active la 48 de ore de la tratament, ne întoarcem să aplicăm o nouă doză fără costuri suplimentare.',
     'county.ecological': 'Măsuri de Protecție Ecologică',
@@ -1097,7 +1097,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'nav.home': 'Ana Sayfa',
     'nav.services': 'Hizmetlerimiz',
     'nav.calculator': 'Fiyat Hesaplama',
-    'nav.languages': 'Diller 🌐',
+    'nav.languages': 'Diller',
     'nav.faqs': 'Sık Sorulan Sorular',
     'nav.reviews': 'Yorumlar',
     'nav.callNow': 'Merkezi Ara',
@@ -1111,8 +1111,8 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'hero.btnBook': 'Online Rezervasyon Yap',
     'hero.btnCall': 'Acil Yardım Hattını Ara',
     'hero.guarantee': '%100 Arı Temizleme Garantisi',
-    'hero.certified': 'BPCA Sertifikalı',
-    'hero.insurance': '£5M Mali Mesuliyet Sigortası',
+    'hero.certified': 'HSE/BPR Onaylı',
+    'hero.insurance': 'Şeffaf Fiyatlandırma',
 
     // Quick Stats
     'stats.activeTechs': 'Nöbetçi Aktif Uzmanlar',
@@ -1192,7 +1192,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     // Footer
     'footer.desc': 'Profesyonel, sertifikalı yaban arısı ve eşek arısı yuvası imhası hizmetleri. Londra, Surrey, Kent, Essex, Hertfordshire ve Berkshire genelinde 7/24 çalışıyoruz.',
     'footer.hours': 'Çalışma Saatleri: 7 Gün 24 Saat Kesintisiz Acil Hizmet',
-    'footer.disclaimer': 'Tüm tedaviler COSHH yönetmeliklerine ve sağlık güvenlik standartlarına tamamen uygundur. Uzmanlarımız BPCA onaylıdır.',
+    'footer.disclaimer': 'Tüm tedaviler COSHH yönetmeliklerine ve sağlık güvenlik standartlarına tamamen uygundur. Uzmanlarımız güvenli uygulama eğitimi almıştır.',
     'footer.rights': 'Tüm hakları saklıdır. Profesyonel Yaban Arısı & Haşere Kontrol Hizmetleri.',
 
     // County / Postcode Page
@@ -1203,8 +1203,8 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'county.warrantyVal': '%100 Güvenli',
     'county.commitment': 'Hizmet Güvencemiz',
     'county.protocols': 'Bu Bölge İçin Hizmet Protokolleri',
-    'county.bpca': 'BPCA Sertifikalı Teknisyenler',
-    'county.bpcaDesc': 'Nöbetçi olan her bir uzman tam yetkili olup COSHH yönetmeliklerinde eğitilmiştir ve £5M sorumluluk teminatına sahiptir.',
+    'county.bpca': 'HSE/BPR Onaylı Teknisyenler',
+    'county.bpcaDesc': 'Nöbetçi olan her bir uzman tam yetkili olup COSHH yönetmeliklerinde eğitilmiştir ve tam koruyucu ekipmana sahiptir.',
     'county.retreatment': '%100 Ücretsiz Yeniden İlaçlama Garantisi',
     'county.retreatmentDesc': 'Uygulamadan sonraki 48 saat içinde aktif arılar hala mevcutsa, yuvayı ücretsiz olarak yeniden ilaçlamak için geri dönüyoruz.',
     'county.ecological': 'Ekolojik Koruma Önlemleri',
@@ -1215,7 +1215,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'nav.home': 'الصفحة الرئيسية',
     'nav.services': 'خدماتنا',
     'nav.calculator': 'حاسبة التكلفة',
-    'nav.languages': 'اللغات 🌐',
+    'nav.languages': 'اللغات',
     'nav.faqs': 'الأسئلة الشائعة',
     'nav.reviews': 'التقييمات',
     'nav.callNow': 'اتصل بالموظف المختص',
@@ -1229,7 +1229,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'hero.btnBook': 'احجز الخدمة عبر الإنترنت',
     'hero.btnCall': 'اتصل بخط الطوارئ الساخن',
     'hero.guarantee': 'ضمان القضاء التام 100%',
-    'hero.certified': 'معتمد من BPCA',
+    'hero.certified': 'منتجات معتمدة HSE/BPR',
     'hero.insurance': 'تأمين ضد المسؤولية بقيمة 5 ملايين جنيه إسترليني',
 
     // Quick Stats
@@ -1310,7 +1310,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     // Footer
     'footer.desc': 'خدمات احترافية معتمدة لإبادة أعشاش الدبابير والزنابير. نعمل على مدار الساعة طوال أيام السنة في لندن، ساري، كينت، إيسكس، هيرتفوردشاير، وبيركشاير.',
     'footer.hours': 'ساعات العمل: خدمة الطوارئ على مدار الساعة 24/7/365',
-    'footer.disclaimer': 'تتوافق جميع العلاجات بدقة مع لوائح COSHH ومعايير الصحة والسلامة. جميع الفنيين مكافحة الدبابير معتمدون من BPCA.',
+    'footer.disclaimer': 'تتوافق جميع العلاجات بدقة مع لوائح COSHH ومعايير الصحة والسلامة. جميع الفنيين مكافحة الدبابير مدربون على المعالجة الآمنة.',
     'footer.rights': 'جميع الحقوق محفوظة. الخدمات المهنية لإبادة الدبابير والزنابير الآفات.',
 
     // County / Postcode Page
@@ -1321,7 +1321,7 @@ export const translations: Record<LanguageCode, Record<string, string>> = {
     'county.warrantyVal': 'آمن 100%',
     'county.commitment': 'التزامنا بالتغطية',
     'county.protocols': 'بروتوكولات الخدمة لهذا الموقع',
-    'county.bpca': 'فنيون معتمدون من BPCA',
+    'county.bpca': 'فنيون مدربون على المعالجة الآمنة',
     'county.bpcaDesc': 'كل أخصائي مناوب مؤهل تأهيلاً كاملاً، ومدرب على لوائح COSHH ويحمل تأميناً ضد المسؤولية بقيمة 5 ملايين جنيه إسترليني.',
     'county.retreatment': 'ضمان إعادة المعالجة 100% مجاناً',
     'county.retreatmentDesc': 'إذا كانت هناك دبابير نشطة لا تزال موجودة بعد 48 ساعة من المعالجة، فسنعود لإعادة رش العش مجاناً دون تكلفة إضافية.',
